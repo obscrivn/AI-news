@@ -1,108 +1,108 @@
 {
-  "lastUpdated": "2026-11-28T12:00:00Z",
+  "lastUpdated": "2026-11-29T12:00:00Z",
   "highlights": [
-    "The open-source AI landscape is rapidly advancing with specialized, high-performance models like Ant Group's 560B medical MoE and Sakana AI's efficient 30B reasoning model, pushing the boundaries of accessible large-scale AI.",
-    "Major strides in AI security and agent capabilities are evident with OpenAI and Cisco releasing Shirudo, an open-source Linux runtime for agent-based system defense, alongside Anthropic's Claude Ship for automated GitHub PR review.",
-    "Google significantly expanded its Gemini ecosystem, introducing the Gemini Omni 1.2 Flash for cost-effective, high-quality video generation and new Tool Retrieval and Decisions APIs, empowering developers to build more sophisticated multimodal agents."
+    "Leading AI models are advancing scientific frontiers with GPT-6 demonstrating protein design capabilities, while Ant Group introduces a significant 560B-parameter open-weight medical MoE model.",
+    "Enterprise AI adoption is being streamlined with platforms like nexos.ai offering unified AI gateways for over 200 models with built-in governance, and Google Cloud launching a dedicated Gemini solution for healthcare.",
+    "Developer tools are enhancing agent capabilities and efficiency, featuring new Gemini API tool retrieval for reduced token usage, an open-source Linux runtime (Shirudo) for agent-based system defense, and practical guides for building and evaluating multi-agent systems."
   ],
   "agents": [
     {
       "title": "Anthropic Launches Claude Ship for GitHub Pull Request Review and Fixes",
-      "summary": "Anthropic's Claude Ship bundles Code Review, PR Steward, and Claude Approvals to automate GitHub pull request review, fixing, and approval, offering a powerful suite for developers to streamline code workflows.",
+      "summary": "Anthropic's Claude Ship introduces a suite of agents (Code Review, PR Steward, Claude Approvals) to automate GitHub pull request review, fixing, and approval, enhancing development workflows.",
       "link": "https://www.marktechpost.com/2026/11/23/anthropic-claude-ship-pull-request-agents/",
       "source": "MarkTechPost"
     },
     {
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "summary": "This customer story from OpenAI details how iFood successfully implemented and scaled coding agents across 15,000 repositories, demonstrating practical enterprise-level deployment and management of AI development tools.",
-      "link": "https://openai.com/business/customer-stories/ifood",
-      "source": "OpenAI News"
+      "title": "OpenAI and Cisco Releases Shirudo: An Open-Source Linux Runtime Allowing Agents to Defend Systems Without Downtime",
+      "summary": "OpenAI and Cisco launched Shirudo, a BSD-licensed eBPF runtime for Linux, enabling AI agents to create 'shields' to block exploit paths on running systems without downtime, enhancing system security.",
+      "link": "https://www.marktechpost.com/2026/11/24/openai-cisco-shirudo-ebpf-linux-runtime/",
+      "source": "MarkTechPost"
     },
     {
-      "title": "Richpanel helps companies automate 50% of support in 30 days",
-      "summary": "Richpanel leverages OpenAI's GPT-6 Astra, Sol, and Luna models to equip its AI support agents with advanced tools and procedures, enabling companies to automate a significant portion of customer support efficiently.",
-      "link": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "source": "OpenAI News"
+      "title": "An Indic Voice Agent with CUGA",
+      "summary": "This update showcases the development of an Indic Voice Agent utilizing CUGA, demonstrating advancements in building specialized voice-controlled AI systems for diverse language contexts.",
+      "link": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
+      "source": "Hugging Face Blog"
     }
   ],
   "models": [
     {
-      "title": "Ant Group Releases LingSante-3.1-flash: Open-Weight MoE Medical AI Model",
-      "summary": "Ant Group's Afu team open-sourced LingSante-3.1-flash, a 560B-parameter Mixture-of-Experts (MoE) medical AI model with 25B active parameters, a 1M-token context, and an MIT license, achieving top ranks on InclusionMed.",
-      "link": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/",
-      "source": "MarkTechPost"
-    },
-    {
       "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "summary": "GPT-6 models now exhibit advanced capabilities in designing protein structures and sequences through reasoning and code, with laboratory tests confirming evidence of binding across five distinct targets, signifying a breakthrough in biomedical AI.",
+      "summary": "GPT-6 models now exhibit the intrinsic ability to design protein structures and sequences using reasoning and code, with laboratory tests confirming binding across five targets, marking a significant biological AI advancement.",
       "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
       "source": "OpenAI News"
     },
     {
-      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-      "summary": "Gemini Omni 1.2 Flash is introduced, offering native 15-second video generation and editing with stronger consistency and a 30% lower pricing, making multimodal content creation more accessible and efficient for developers.",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
+      "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
+      "summary": "Ant Group open-sourced LingSante-3.1-flash, a 560B-parameter MoE medical AI model with 25B active parameters and a 1M-token context under an MIT license, achieving top ranks in medical benchmarks.",
+      "link": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/",
+      "source": "MarkTechPost"
+    },
+    {
+      "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
+      "summary": "Google is integrating Gemini 4 Hydrogen into Google Search globally, promising more helpful, visual, and intuitive responses to user queries, significantly enhancing the search experience.",
+      "link": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
       "source": "Google AI Blog"
     }
   ],
   "tools": [
     {
-      "title": "OpenAI and Cisco Releases Shirudo: An Open-Source Linux Runtime for Agent Defense",
-      "summary": "OpenAI and Cisco released Shirudo, a pre-release, BSD-licensed eBPF runtime for Linux, enabling AI agents to write signed 'shields' that block exploit paths on running systems without downtime, enhancing system security.",
-      "link": "https://www.marktechpost.com/2026/11/24/openai-cisco-shirudo-ebpf-linux-runtime/",
+      "title": "nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in",
+      "summary": "nexos.ai introduces an AI Adoption Platform with a unified AI Gateway, allowing enterprises to manage and govern over 200 AI models with built-in budget limits and governance features.",
+      "link": "https://www.marktechpost.com/2026/11/26/nexos-ai-ai-gateway-200-models-governance/",
       "source": "MarkTechPost"
     },
     {
       "title": "Introducing Tool Retrieval in the Gemini API",
-      "summary": "Google launched Tool Retrieval in the Gemini API, now in preview, allowing agents to access hundreds of tools while using fewer tokens, significantly enhancing the capability and efficiency of agent-based applications.",
+      "summary": "Google has launched Tool Retrieval in the Gemini API (preview), enabling developers to provide agents access to hundreds of tools more efficiently while consuming fewer tokens, streamlining complex integrations.",
       "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
       "source": "Google AI Blog"
     },
     {
-      "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
-      "summary": "The new Gemini Decisions API, powered by the state-of-the-art Gemini Decision model, offers fast, calibrated multimodal decisions, providing developers with a powerful new tool for building intelligent applications requiring complex reasoning.",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
-      "source": "Google AI Blog"
+      "title": "Tencent Open-Sources DFly2: Speculative Decoding That Reuses the Target’s Sparse KV Cache",
+      "summary": "Tencent open-sourced DFly2, a speculative decoding drafter for sparse-attention LLMs that reuses the target's KV cache, eliminating draft KV memory and boosting 64K serving throughput by up to 81%.",
+      "link": "https://www.marktechpost.com/2026/11/26/tencent-dfly2-speculative-decoding-sparse-models/",
+      "source": "MarkTechPost"
     }
   ],
   "companies": [
     {
       "title": "Google Cloud launches Gemini for healthcare.",
-      "summary": "Google Cloud introduced Gemini for healthcare, a specialized AI solution designed to unify clinical data and automate workflows, aiming to reduce administrative burnout and streamline operations within the healthcare sector.",
+      "summary": "Google Cloud introduced Gemini for healthcare, aiming to unify clinical data and automate workflows, which will help reduce administrative burdens and enhance operational efficiency in the healthcare sector.",
       "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
       "source": "Google AI Blog"
     },
     {
-      "title": "Adobe’s creative and productivity tools integrate with Google apps",
-      "summary": "Google and Adobe announced a partnership to integrate Adobe's creative and productivity tools more closely with Google apps, allowing users to edit PDFs in Drive and leverage Adobe AI directly within Gemini.",
+      "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
+      "summary": "Google and Adobe are partnering to integrate creative and productivity tools, allowing users to edit PDFs in Drive and leverage Adobe AI directly within Google Gemini, enhancing workflow synergy.",
       "link": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
       "source": "Google AI Blog"
     },
     {
-      "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
-      "summary": "Hugging Face and OpenRouter have partnered to simplify the deployment and running of open-weight models, streamlining access and reducing friction for developers and researchers utilizing these models.",
-      "link": "https://huggingface.co/blog/openrouter",
-      "source": "Hugging Face Blog"
+      "title": "How Gemini is changing the game for Golden State's organization and fans.",
+      "summary": "Google Gemini is partnering with the Golden State Warriors to enhance fan experiences and streamline business operations for the team and Chase Center, demonstrating AI's application in sports and entertainment.",
+      "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+      "source": "Google AI Blog"
     }
   ],
   "learning": [
     {
       "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "summary": "This Hugging Face blog post provides a comprehensive guide on building, training, and evaluating multi-agent systems, offering essential insights for developers exploring complex AI interactions and coordination.",
+      "summary": "This guide provides comprehensive insights into the methodologies for building, training, and effectively evaluating complex multi-agent AI systems, crucial for developing advanced autonomous applications.",
       "link": "https://huggingface.co/blog/training-swarms",
       "source": "Hugging Face Blog"
     },
     {
       "title": "How to build and maintain an agentic evaluation",
-      "summary": "This guide from Hugging Face details the process of building and maintaining robust agentic evaluations, crucial for ensuring the reliability, safety, and performance of AI agents in development and deployment.",
+      "summary": "A practical guide detailing the processes for constructing and continuously maintaining robust evaluation frameworks for AI agents, essential for ensuring their reliability and performance.",
       "link": "https://huggingface.co/blog/agentic-evals",
       "source": "Hugging Face Blog"
     },
     {
-      "title": "27 Cybersecurity Terms to Prepare You for the Age of AI",
-      "summary": "IBM's 2026 report highlights the evolving cybersecurity landscape due to AI, with this article providing 27 essential terms to understand how AI is impacting both defense and attack vectors in security.",
-      "link": "https://www.marktechpost.com/2026/11/23/27-ai-cybersecurity-terms/",
-      "source": "MarkTechPost"
+      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+      "summary": "This article offers guidance on leveraging Nemotron 3.5 Parse by utilizing open data, applying fine-tuning techniques, and optimizing for faster inference, enabling developers to build high-performance applications.",
+      "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+      "source": "Hugging Face Blog"
     }
   ]
 }
