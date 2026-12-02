@@ -1,107 +1,107 @@
 {
-  "lastUpdated": "2026-11-30T23:59:59Z",
+  "lastUpdated": "2026-12-02T12:00:00Z",
   "highlights": [
-    "AI agent development is rapidly maturing, with new frameworks addressing critical concerns like security, multi-step reasoning for complex tasks like medical diagnostics, and automating core software engineering workflows.",
-    "Frontier model capabilities are expanding into novel scientific domains, notably protein design, while powerful new models are being integrated into widely used consumer products, democratizing advanced AI experiences.",
-    "The ecosystem for AI deployment is being fortified with crucial tools, including open-source runtimes for AI-driven system defense and enhanced API features to improve agent functionality and efficiency for enterprise builders."
+    "Tech giants and open-source labs push frontier scale, with Amazon releasing Ergo (1.1T MoE) and Prior Labs launching TabPFN-4 supporting 10M rows in context.",
+    "Agentic architecture shifts toward gateway-driven efficiency, evidenced by DoorDash cutting LLM search costs 98% using MCP search gateways and Google introducing Gemini API tool retrieval.",
+    "Specialized models and domain-specific benchmarks like Google DeepMind's CellGemma and Ant Group's LingSante-3.1-flash expand medical and biological AI capabilities."
   ],
   "agents": [
     {
-      "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
-      "summary": "TRIDENT is a secure agentic AI framework that splits agents across three LLMs to provably bound untrusted data influence, ensuring security policies originate only from trusted inputs and defending against indirect prompt injection attacks.",
-      "link": "https://arxiv.org/abs/2611.35150",
-      "source": "arXiv cs.AI"
+      "title": "Introducing DR Tulu 2: An Open Deep Research Agent",
+      "summary": "AllenAI releases DR Tulu 2, an open deep research agent trained across diverse simulated environments to tackle complex information-seeking workflows.",
+      "link": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "source": "Hugging Face Blog"
     },
     {
-      "title": "An agentic system for automated evidence-grounded echocardiography interpretation (EchoKepler)",
-      "summary": "EchoKepler is an agentic system that automates evidence-grounded echocardiography interpretation, orchestrating diagnostic tools, self-reflection, and report generation, significantly outperforming existing models in medical decision-making.",
-      "link": "https://arxiv.org/abs/2611.35311",
-      "source": "arXiv cs.AI"
+      "title": "Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding",
+      "summary": "Amazon launches Ergo, a 1.1T-parameter open-weight Mixture-of-Experts model designed specifically for high-performance agentic software engineering workflows.",
+      "link": "https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/",
+      "source": "MarkTechPost"
     },
     {
-      "title": "Anthropic Launches Claude Ship for GitHub Pull Request Review and Fixes",
-      "summary": "Anthropic's Claude Ship bundles AI agents for automated code review, PR stewardship, and approvals, streamlining GitHub pull request workflows for faster development cycles, with Code Review now generally available.",
-      "link": "https://www.marktechpost.com/2026/11/23/anthropic-claude-ship-pull-request-agents/",
+      "title": "DoorDash Cuts LLM Search Costs 98% With an MCP Search Gateway",
+      "summary": "DoorDash decouples search grounding from model APIs into a shared MCP gateway, dramatically lowering query costs while maintaining production accuracy.",
+      "link": "https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/",
       "source": "MarkTechPost"
     }
   ],
   "models": [
     {
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "summary": "OpenAI's GPT-6 models have showcased the ability to intrinsically design protein structures and sequences using reasoning and code, with lab tests providing evidence of binding across five targets, accelerating drug discovery and biotech innovation.",
-      "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "source": "OpenAI News"
-    },
-    {
-      "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
-      "summary": "Ant Group's Afu team has open-sourced LingSante-3.1-flash, a massive 560B-parameter Mixture-of-Experts (MoE) medical AI model featuring a 1M-token context window and an MIT license, achieving top rankings on medical benchmarks.",
-      "link": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/",
+      "title": "Prior Labs Releases TabPFN-4: A Tabular Foundation Model with 10M Context Rows",
+      "summary": "Prior Labs launches TabPFN-4, capable of utilizing up to 10 million rows as context in a single forward pass for high-scale tabular data tasks.",
+      "link": "https://www.marktechpost.com/2026/12/02/prior-labs-tabpfn-4-tabular-foundation-model-10-million-rows/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
-      "summary": "Google is globally integrating Gemini 4 Hydrogen into its Search platform, promising more helpful, visual, and intuitive responses, marking a significant advancement in personalized search experiences.",
-      "link": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
-      "source": "Google AI Blog"
+      "title": "Google DeepMind Releases CellGemma for Cell Drug Response",
+      "summary": "Google DeepMind introduces CellGemma under Apache 2.0, built on Gemma 4 E4B to accurately predict cellular responses to drugs, cytokines, and CRISPR edits.",
+      "link": "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/",
+      "source": "MarkTechPost"
+    },
+    {
+      "title": "Mistral AI Releases Mistral Multimodal Embed",
+      "summary": "Mistral AI launches a 1.24B open-weight multimodal embedder that maps images, videos, and multilingual text into a unified 1,024-dimension vector space.",
+      "link": "https://www.marktechpost.com/2026/12/01/mistral-ai-releases-mistral-multimodal-embed-clipstral/",
+      "source": "MarkTechPost"
     }
   ],
   "tools": [
     {
-      "title": "OpenAI and Cisco Releases Shirudo: An Open-Source Linux Runtime Allowing Agents to Defend Systems Without Downtime",
-      "summary": "OpenAI and Cisco introduced Shirudo, an open-source, BSD-licensed eBPF runtime for Linux, enabling AI agents to block exploit paths on running systems instantly while development teams prepare and roll out permanent patches.",
-      "link": "https://www.marktechpost.com/2026/11/24/openai-cisco-shirudo-ebpf-linux-runtime/",
-      "source": "MarkTechPost"
-    },
-    {
       "title": "Introducing Tool Retrieval in the Gemini API",
-      "summary": "Google has launched Tool Retrieval in the Gemini API, now in preview, allowing developers to give their AI agents access to hundreds of tools with significantly fewer tokens, enhancing efficiency and capability for agentic applications.",
+      "summary": "Google adds Tool Retrieval to the Gemini API, enabling developers to grant agents access to hundreds of tools while drastically reducing token overhead.",
       "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
       "source": "Google AI Blog"
     },
     {
-      "title": "nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in",
-      "summary": "nexos.ai has released an AI Adoption Platform that consolidates over 200 models behind a single AI Gateway, offering built-in budget limits and robust governance features crucial for enterprise-scale AI deployment and management.",
-      "link": "https://www.marktechpost.com/2026/11/26/nexos-ai-ai-gateway-200-models-governance/",
+      "title": "LlamaIndex Releases OCRia-nano-1 for CPU Document Parsing",
+      "summary": "LlamaIndex releases an 8.1M-parameter OCR model running inside LiteParse on CPU, delivering fast and efficient document layout and table recovery.",
+      "link": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
+      "source": "MarkTechPost"
+    },
+    {
+      "title": "Meet Claude-BugHunter: Open-Source Bug Bounty Skill Bundle for Claude Code",
+      "summary": "An open-source skill bundle equips Claude Code with 85 bug bounty skills, validation gates, and scope-enforcing engines derived from real security disclosures.",
+      "link": "https://www.marktechpost.com/2026/11/30/elementalsoul-claude-bughunter-bug-bounty-skills-claude-code/",
       "source": "MarkTechPost"
     }
   ],
   "companies": [
     {
-      "title": "People must remain in control of the future",
-      "summary": "OpenAI has published proposals for shared AI safety standards, emphasizing the critical need for human control as AI capabilities advance, setting a precedent for responsible AI development.",
-      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "title": "OpenAI and AWS Expand Partnership at re:Invent",
+      "summary": "OpenAI and AWS deepen their enterprise alliance to bolster cybersecurity defenses and accelerate production AI deployments.",
+      "link": "https://openai.com/index/openai-aws-reinvent-2026",
       "source": "OpenAI News"
     },
     {
-      "title": "We're rolling out a new model training control for Search Services History.",
-      "summary": "Google is introducing a new privacy control that allows users to opt out of their Search, Maps, and Shopping history being used for AI model training, offering greater data governance and user choice.",
-      "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "title": "Google and Adobe Bring Creative and Productivity Tools Closer",
+      "summary": "Google and Adobe announce a broad partnership integration, bringing Adobe's PDF editing and creative AI tools directly into everyday Google workspace apps.",
+      "link": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
       "source": "Google AI Blog"
     },
     {
-      "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
-      "summary": "Google and Adobe are deepening their partnership to integrate creative and productivity tools, enabling users to edit PDFs directly in Google Drive and leverage Adobe AI features within Gemini, enhancing workflow efficiency and collaboration.",
-      "link": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
-      "source": "Google AI Blog"
+      "title": "OpenAI and Cisco Introduce Shirudo",
+      "summary": "OpenAI and Cisco unveil Shirudo, an open-source Linux runtime designed to protect live systems while hotfixing vulnerabilities.",
+      "link": "https://openai.com/index/introducing-shirudo",
+      "source": "OpenAI News"
     }
   ],
   "learning": [
     {
-      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "summary": "This article provides a comprehensive guide on the methodologies for building, training, and rigorously evaluating multi-agent AI systems, essential for developers looking to create complex, collaborative AI solutions.",
+      "title": "Swarms, Flocks, Gangs: How to Build, Train, and Evaluate Multi-Agent Systems",
+      "summary": "A comprehensive guide on Hugging Face breaking down the architectures, training strategies, and evaluation frameworks for multi-agent systems.",
       "link": "https://huggingface.co/blog/training-swarms",
       "source": "Hugging Face Blog"
     },
     {
-      "title": "How to build and maintain an agentic evaluation",
-      "summary": "This guide outlines best practices for constructing and sustaining robust agentic evaluations, which is crucial for ensuring the reliability, safety, and continuous improvement of AI agents in deployment.",
+      "title": "How to Build and Maintain an Agentic Evaluation",
+      "summary": "An in-depth tutorial exploring best practices for designing, implementing, and maintaining robust evaluation pipelines for autonomous agents.",
       "link": "https://huggingface.co/blog/agentic-evals",
       "source": "Hugging Face Blog"
     },
     {
-      "title": "Perplexity and Intelligence",
-      "summary": "OpenAI explores how perplexity serves as a fundamental metric for measuring progress in AI models, advocating for its role in establishing a shared approach to evaluating the emerging capabilities of advanced AI systems.",
-      "link": "https://openai.com/index/perplexity-and-intelligence",
+      "title": "Connected Intelligence for In-House Legal",
+      "summary": "An educational resource showcasing how in-house legal teams can leverage AI to connect business context, scale review workflows, and optimize outside counsel.",
+      "link": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
       "source": "OpenAI News"
     }
   ]
