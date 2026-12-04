@@ -1,101 +1,107 @@
 {
-  "lastUpdated": "2026-12-03T15:40:39.234Z",
+  "lastUpdated": "2026-12-04T18:00:00Z",
   "highlights": [
-    "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases",
-    "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL",
-    "The Generative AI Recommender Report 2026: A Landscape on Semantic IDs, Reinforcement Learning RL and Single-Model Serving"
+    "Open-weight Mixture-of-Experts architectures are reaching massive scales, headlined by MiniMax M4's 2.74T SSD-offloaded model and Alibaba's 1M-context Qwen4-35B-A3B.",
+    "Tool execution for autonomous agents is advancing rapidly with dynamic API prompt updates from Google and zero-refusal tool safety frameworks like TagOut.",
+    "Enterprise AI adoption accelerates as major platforms move multi-agent swarms into production workflows alongside expanded OpenAI cloud integrations."
   ],
   "agents": [
     {
-      "title": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work",
-      "summary": "Alibaba’s Qwen team has released Qwen-Audio-3.1-Live, a full-duplex speech model for live calls and task work. Qwen-Audio-3.1-Live is a hosted voice s...",
+      "title": "Ai2 Releases MolmoWeb 2: Open Visual Web Agent",
+      "summary": "Ai2 released MolmoWeb 2, an open visual web agent family (4B to 27B) achieving up to 94.2% on WebVoyager by using RL to navigate complex browser interfaces.",
+      "link": "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/",
+      "source": "MarkTechPost"
+    },
+    {
+      "title": "Qwen-Audio-3.1-Live: Full-Duplex Speech Model for Agent Workflows",
+      "summary": "Alibaba launched a full-duplex hosted voice model that enables live voice conversation while delegating complex tasks to backend agent execution systems.",
       "link": "https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
-      "summary": "arXiv:2612.02471v1 Announce Type: new \nAbstract: A proof assistant can check a proof correctly while an interface displays the wrong result. We study ...",
-      "link": "https://arxiv.org/abs/2612.02471",
-      "source": "arXiv cs.AI"
-    },
-    {
-      "title": "Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents",
-      "summary": "arXiv:2612.02758v1 Announce Type: new \nAbstract: Small Language Models (SLMs) are a natural component for on-device Computer-Using Agents (CUAs), keep...",
-      "link": "https://arxiv.org/abs/2612.02758",
+      "title": "ORGWorld: Benchmarking Autonomous AI Coworkers in Enterprise Environments",
+      "summary": "Researchers introduced ORGWorld to evaluate AI agents across 56 simulated full-day company environments with multi-system dependencies and colleague interactions.",
+      "link": "https://arxiv.org/abs/2612.04464",
       "source": "arXiv cs.AI"
     }
   ],
   "models": [
     {
-      "title": "Meet IBM Granite Docling V2: A Family of Open 2B and 500M Models that Converts Pages to DocLang",
-      "summary": "IBM released Granite Docling V2, 2 Apache 2.0 vision-language models (2B and 500M) that convert page images into structured DocLang in one pass. The 2...",
-      "link": "https://www.marktechpost.com/2026/12/02/ibm-granite-docling-v2-doclang-document-conversion/",
+      "title": "MiniMax M4: 2.74T Open-Weight MoE Model with SSD Offloading",
+      "summary": "MiniMax released M4, a 2.74T parameter open-weight MoE model featuring 66B active parameters, 1M context, and native KV cache offloading to SSDs for low-cost inference.",
+      "link": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response",
-      "summary": "Google DeepMind released CellGemma, an Apache 2.0 model built on Gemma 4 E4B that predicts how human cells respond to drugs, cytokines and CRISPR edit...",
-      "link": "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/",
+      "title": "Alibaba Qwen4-35B-A3B: Apache 2.0 MoE with 1M Context Window",
+      "summary": "Alibaba open-sourced Qwen4-35B-A3B, featuring 3B active parameters, native 1M token context, and multi-modal text, image, and video input capabilities.",
+      "link": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding",
-      "summary": "Amazon released Ergo, a 1.1T-parameter open-weight MoE model with 55B active parameters and a 1M-token context, built for agentic coding. It scores 74...",
-      "link": "https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/",
+      "title": "Google MedGemma 2: Open Medical Model with Tool Calling",
+      "summary": "Google released MedGemma 2, an open-weight medical foundation model built on Gemma 4, offering desktop and on-device (E4B) options with native tool execution.",
+      "link": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
       "source": "MarkTechPost"
     }
   ],
   "tools": [
     {
-      "title": "Track-It: An Open-Source Toolkit for Synchronized Multimodal Data Collection, Annotation, and Face Anonymization",
-      "summary": "arXiv:2612.02810v1 Announce Type: new \nAbstract: This work presents Track-It, an open source toolkit for building high-quality multimodal datasets for...",
-      "link": "https://arxiv.org/abs/2612.02810",
-      "source": "arXiv cs.AI"
-    },
-    {
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "summary": "No description available.",
-      "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "source": "Hugging Face Blog"
-    }
-  ],
-  "companies": [
-    {
-      "title": "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases",
-      "summary": "NVIDIA Kumo Engine is an Apache 2.0 Python and Rust engine that turns relational tables into an on-disk graph, samples time-correct neighborhoods from...",
+      "title": "NVIDIA Kumo Engine: Open-Source Relational GNN Training",
+      "summary": "NVIDIA open-sourced Kumo Engine, an Apache 2.0 Python/Rust tool that turns SQL tables into on-disk graphs for training GNNs on billion-row databases.",
       "link": "https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/",
       "source": "MarkTechPost"
     },
     {
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plu...",
+      "title": "Google Gemini API Mid-Conversation Instructions",
+      "summary": "Developers can now update system instructions and available tools dynamically mid-call in the Gemini API while preserving prompt caching efficiency.",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "Google AI Blog"
+    },
+    {
+      "title": "TagOut: Runtime Defense for Restricting LLM Agent Tools",
+      "summary": "TagOut provides a training-free framework that dynamically removes restricted tool definitions at runtime to eliminate unauthorized execution and false promises.",
+      "link": "https://arxiv.org/abs/2612.04470",
+      "source": "arXiv cs.AI"
+    }
+  ],
+  "companies": [
+    {
+      "title": "OpenAI and Salesforce Expand Strategic Enterprise Partnership",
+      "summary": "Salesforce and OpenAI updated their platform integration to deliver native sales, marketing, and revenue operations workflows directly inside ChatGPT and proactive dots.",
       "link": "https://openai.com/index/expanding-our-salesforce-partnership",
       "source": "OpenAI News"
     },
     {
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography...",
-      "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "title": "OpenAI and AWS Expand Enterprise Cloud AI Partnership at re:Invent",
+      "summary": "OpenAI and AWS expanded their partnership to help enterprises deploy frontier AI models and strengthen cyber defense infrastructure directly within AWS environments.",
+      "link": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source": "OpenAI News"
+    },
+    {
+      "title": "OpenAI Releases Proactive 'Dots' Assistants globally in ChatGPT Plus",
+      "summary": "OpenAI rolled out proactive autonomous assistants called 'dots' to ChatGPT Plus users worldwide to perform background tasks across connected consumer and workplace apps.",
+      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
       "source": "OpenAI News"
     }
   ],
   "learning": [
     {
-      "title": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL",
-      "summary": "Ai2 released MolmoWeb 2, an open visual web agent family in 4B, 9B and 27B sizes built on Qwen3.5. The 27B model scores 94.2% on WebVoyager and 75.3% ...",
-      "link": "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/",
-      "source": "MarkTechPost"
+      "title": "How to Build, Train, and Evaluate Multi-Agent Systems: Swarms, Flocks, Gangs",
+      "summary": "A comprehensive developer guide from Hugging Face breaking down core design patterns, training strategies, and evaluation tactics for multi-agent architectures.",
+      "link": "https://huggingface.co/blog/training-swarms",
+      "source": "Hugging Face Blog"
     },
     {
-      "title": "The Generative AI Recommender Report 2026: A Landscape on Semantic IDs, Reinforcement Learning RL and Single-Model Serving",
-      "summary": "The Generative Recommender Report 2026 maps 24 systems from 12 companies. Kuaishou, Tencent and Pinterest fold cascade stages into 1 model in producti...",
+      "title": "The Generative AI Recommender Systems Report 2026",
+      "summary": "An industry report analyzing 24 production recommender implementations utilizing single-model serving, semantic IDs, and reinforcement learning.",
       "link": "https://www.marktechpost.com/2026/12/02/generative-ai-recommender-report-2026/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Prior Labs Releases TabPFN-4: A Tabular Foundation Model That Uses 10M Rows as Context in One Forward Pass",
-      "summary": "Prior Labs released TabPFN-4, a tabular foundation model that uses up to 10 million rows as context in a single forward pass. It is live through the P...",
-      "link": "https://www.marktechpost.com/2026/12/02/prior-labs-tabpfn-4-tabular-foundation-model-10-million-rows/",
+      "title": "AWS Alternatives and Real-World GPU Cloud Cost Ranking 2026",
+      "summary": "A real-world breakdown analyzing cost-effective alternative cloud providers for hosting compute, storage, and specialized AI GPU workloads.",
+      "link": "https://www.marktechpost.com/2026/12/02/cheaper-aws-alternatives/",
       "source": "MarkTechPost"
     }
   ]
