@@ -1,107 +1,108 @@
 {
-  "lastUpdated": "2026-12-06T12:00:00Z",
+  "lastUpdated": "2026-12-07T12:00:00Z",
   "highlights": [
-    "A massive wave of high-parameter, open-weight foundation models hit the ecosystem, led by Alibaba's Qwen4-35B-A3B with 1M context, MiniMax M4, and Amazon's text-steered Chronos-3.",
-    "Major developer platform updates from Google and OpenAI bring native mid-conversation tool and prompt updates, expanding autonomous agent capabilities for production use cases."
+    "A massive wave of open-weight frontier models dominates the ecosystem, led by Alibaba's Qwen4-35B-A3B with a native 1M context, MiniMax's 2.74T MoE, and Amazon's text-steered Chronos-3 time series model.",
+    "Infrastructure optimizations like NVIDIA's ExpertScaler and Kumo Engine are bridging enterprise databases and hardware limitations to make giant MoE and GNN deployments production-ready.",
+    "Advanced agentic frameworks and reasoning topologies, such as Ai2's MolmoWeb 2 and workflow self-optimization architectures, are driving autonomous web navigation and iterative self-improvement."
   ],
   "agents": [
     {
-      "title": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With RL",
-      "summary": "Ai2 launched MolmoWeb 2, an open visual web agent family built on Qwen3.5 that achieves a 94.2% score on WebVoyager.",
+      "title": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents",
+      "summary": "Ai2 released MolmoWeb 2, an open visual web agent family built on Qwen3.5 that achieves 94.2% on WebVoyager and powers reliable browser automation.",
       "link": "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Google Discusses How Agents are Reshaping Software Engineering",
-      "summary": "Google Antigravity lead Varun Mohan breaks down how autonomous agents and Gemini 4 are transforming everyday developer workflows.",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "source": "Google AI Blog"
+      "title": "OwnPI: An End-to-End AI Research Agent for Neuroscience",
+      "summary": "OwnPI introduces a specialized agent architecture that automates end-to-end scientific research workflows from initial questions to manuscript prep.",
+      "link": "https://arxiv.org/abs/2612.06341",
+      "source": "arXiv cs.AI"
     },
     {
-      "title": "Bringing Dots to More People in ChatGPT",
-      "summary": "OpenAI expanded the rollout of proactive assistant dots with ChatGPT Plus worldwide, providing automated multi-app execution at home and work.",
-      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "source": "OpenAI News"
+      "title": "Unlabeled Prompt Optimization (UPO) for Agents",
+      "summary": "A novel meta-prompting framework that optimizes agent skills by clustering execution trajectories and applying pattern-level reviewer feedback without sample labels.",
+      "link": "https://arxiv.org/abs/2612.06387",
+      "source": "arXiv cs.AI"
     }
   ],
   "models": [
     {
-      "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
-      "summary": "Alibaba's open-weight MoE model features 3B active parameters, native 1M-token context, text/image/video input, and outperforms prior versions across core benchmarks.",
+      "title": "Alibaba Releases Qwen4-35B-A3B MoE with 1M Context",
+      "summary": "An open-weight MoE model featuring 3B active parameters, native 1M context, and text/image/video multimodal inputs, outperforming earlier iterations across key benchmarks.",
       "link": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
-      "summary": "Amazon introduced Chronos-3, an Apache 2.0 time series foundation model family ranging up to 1.5B parameters supporting zero-shot forecasting with text steering notes.",
+      "title": "Amazon Releases Chronos-3 Time Series Foundation Model",
+      "summary": "A family of Apache 2.0 time series foundation models up to 1.5B parameters that forecast zero-shot with 32K context and plain-text steering notes.",
       "link": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
-      "summary": "MiniMax released M4, a 2.74T-parameter open-weight MoE model featuring 66B active parameters, 1M context, and SSD KV-cache offloading to optimize serving economics.",
+      "title": "MiniMax M4: 2.74T Open-Weight MoE Built for Chip Limits",
+      "summary": "A massive open-weight MoE model with 66B active parameters, SSD offloading for KV caching, and top-tier performance on 27 of 30 benchmarks.",
       "link": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/",
       "source": "MarkTechPost"
     }
   ],
   "tools": [
     {
-      "title": "Introducing Mid-Conversation Instructions in the Gemini API",
-      "summary": "Google updated the Gemini API to let developers update system instructions and tools mid-conversation while perfectly preserving the active prompt cache.",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "source": "Google AI Blog"
-    },
-    {
-      "title": "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases",
-      "summary": "NVIDIA released an Apache 2.0 Python and Rust engine that turns relational tables into on-disk graphs, sampling time-correct neighborhoods directly from NVMe.",
+      "title": "NVIDIA Open-Sources Kumo Engine for Relational Graph Learning",
+      "summary": "An Apache 2.0 Python and Rust engine that turns relational tables into on-disk graphs and trains GNNs on billion-row enterprise datasets using NVMe.",
       "link": "https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Introducing Tool Retrieval in the Gemini API",
-      "summary": "Google released a preview of Tool Retrieval in the Gemini API, enabling agents to dynamically query hundreds of tools while consuming fewer tokens.",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+      "title": "ExpertScaler: Efficient Mixture-of-Experts Inference Runtime",
+      "summary": "A runtime policy that tracks expert loads and dynamically replicates persistently hot experts within memory budgets to eliminate inter-node transfer bottlenecks.",
+      "link": "https://arxiv.org/abs/2612.06435",
+      "source": "arXiv cs.AI"
+    },
+    {
+      "title": "Introducing Mid-Conversation Instructions in Gemini API",
+      "summary": "Developers can now update system instructions and tools mid-conversation while preserving prompt caches for low-latency streaming interactions.",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
       "source": "Google AI Blog"
     }
   ],
   "companies": [
     {
-      "title": "OpenAI and AWS Expand Partnership at re:Invent",
-      "summary": "OpenAI and AWS deepened their strategic partnership to help enterprises strengthen automated cyber defenses and scale production AI workloads securely.",
-      "link": "https://openai.com/index/openai-aws-reinvent-2026",
-      "source": "OpenAI News"
-    },
-    {
-      "title": "OpenAI and Salesforce Expand Partnership for Enterprise Workflows",
-      "summary": "OpenAI and Salesforce integrated sales, marketing, and revenue operations workflows directly into ChatGPT and enterprise dots via updated plugins.",
+      "title": "OpenAI and Salesforce Expand Strategic Partnership",
+      "summary": "Sales, marketing, and revenue operations workflows are brought directly into ChatGPT and enterprise dots via an updated integration.",
       "link": "https://openai.com/index/expanding-our-salesforce-partnership",
       "source": "OpenAI News"
     },
     {
-      "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
-      "summary": "Mistral introduced Crashtral to predict full-vehicle frontal crash deformation and strain, reducing physical simulation requirements up to 27x.",
-      "link": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
-      "source": "MarkTechPost"
+      "title": "OpenAI and Anthropic Issue Joint Statement on Post-Quantum Crypto",
+      "summary": "Leading AI labs report online cryptographic weaknesses and urge faster enterprise migration to NIST's post-quantum standards.",
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI News"
+    },
+    {
+      "title": "Google Brings Gemini 4 Hydrogen to Global Search",
+      "summary": "Google deploys its advanced multimodal model upgrade globally across search services to deliver more visual, intuitive, and contextual answers.",
+      "link": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
+      "source": "Google AI Blog"
     }
   ],
   "learning": [
     {
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "summary": "Comprehensive analysis of ecosystem milestones, model weight availability, and hardware trends across the open-source AI landscape.",
-      "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "source": "Hugging Face Blog"
+      "title": "Google and Kaggle's New AI Evaluation Intensive Course",
+      "summary": "Google and Kaggle are launching a specialized 5-day intensive course focusing on rigorous AI model evaluation techniques for developers.",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "source": "Google AI Blog"
     },
     {
-      "title": "Swarms, Flocks, Gangs: How to Build, Train, and Evaluate Multi-Agent Systems",
-      "summary": "An actionable guide and tutorial on orchestrating, training, and benchmarking multi-agent system architectures effectively.",
-      "link": "https://huggingface.co/blog/training-swarms",
-      "source": "Hugging Face Blog"
+      "title": "Structured Workflow Optimization (SWO) for Agents",
+      "summary": "A research guide and evaluation framework detailing how meta-optimizers can systematically debug and self-improve agent workflows across complex execution surfaces.",
+      "link": "https://arxiv.org/abs/2612.06334",
+      "source": "arXiv cs.AI"
     },
     {
-      "title": "The Generative AI Recommender Report 2026",
-      "summary": "An exhaustive industry breakdown mapping 24 recommender systems, semantic IDs, and single-model cascade production architectures.",
-      "link": "https://www.marktechpost.com/2026/12/02/generative-ai-recommender-report-2026/",
-      "source": "MarkTechPost"
+      "title": "Interpretability Four Levels Tutorial and Framework",
+      "summary": "An academic deep-dive establishing a compositional framework of intelligence—Recognition, Behavior, Decision, and Prediction—to evaluate and steer model architectures.",
+      "link": "https://arxiv.org/abs/2612.06379",
+      "source": "arXiv cs.AI"
     }
   ]
 }
