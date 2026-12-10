@@ -1,108 +1,107 @@
 {
-  "lastUpdated": "2026-12-08T23:59:00Z",
+  "lastUpdated": "2026-12-09T23:59:00Z",
   "highlights": [
-    "Open-weight models achieve breakthrough long-context reasoning and multimodal capacity, led by Alibaba's Qwen4-35B-A3B and MiniMax M4's 2.74T architecture.",
-    "Edge AI and local inference rapidly mature, highlighted by Google's MedGemma 2 offline mobile support and AI2's open visual web agents.",
-    "Major industry consolidation around security infrastructure deepens, with OpenAI, Anthropic, and enterprise giants pushing automated code remediation and post-quantum cryptography standards."
+    "A massive wave of new high-performance open-weight and real-time voice foundation models (Google Gemini 4 Live, Alibaba Qwen4-35B-A3B, and Cohere Transcribe 2.0) has shifted the frontier of multimodal deployment.",
+    "Major developer platform updates from Google and OpenAI are streamlining agent tool retrieval and multi-system workflows while accelerating AI adoption in government and enterprise sectors."
   ],
   "agents": [
     {
-      "title": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With RL",
-      "summary": "Ai2 introduces MolmoWeb 2, an open visual web agent family in 4B, 9B, and 27B sizes that achieves top-tier scores on WebVoyager.",
-      "link": "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/",
-      "source": "MarkTechPost"
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "summary": "Explores proactive agent architectures designed to asynchronously monitor events, make decisions, and report updates back to users without constant prompting.",
+      "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "source": "Hugging Face Blog"
     },
     {
-      "title": "EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery",
-      "summary": "A native mobile RAG framework utilizing on-device embeddings and quantized Gemma-2B to execute semantic candidate matching under strict privacy mandates.",
-      "link": "https://arxiv.org/abs/2612.08013",
-      "source": "arXiv cs.AI"
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "summary": "Introduces a new evaluation framework to rigorously benchmark long-term memory retrieval capabilities in autonomous agent architectures.",
+      "link": "https://huggingface.co/blog/recall-eval",
+      "source": "Hugging Face Blog"
     },
     {
-      "title": "When to Write, Revise, and Retire: Asset Lifecycle Management for LLM Agents",
-      "summary": "Ouroboros introduces a multi-agent framework to persistently store, dynamically revise, and prune tools and memories, significantly boosting task completion.",
-      "link": "https://arxiv.org/abs/2612.08291",
+      "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+      "summary": "Proposes an agentic framework combining visual claims from YOLO with domain knowledge graphs to automate critical power grid maintenance workflows safely.",
+      "link": "https://arxiv.org/abs/2612.11766",
       "source": "arXiv cs.AI"
     }
   ],
   "models": [
     {
+      "title": "Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency",
+      "summary": "Google DeepMind's new real-time voice model delivers a 0.39s time to first audio alongside instant live translation across 70+ languages via the Gemini Live API.",
+      "link": "https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/",
+      "source": "MarkTechPost"
+    },
+    {
       "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
-      "summary": "An Apache 2.0 open-weight MoE model featuring 3B active parameters, text/image/video inputs, and a native 1M-token context window.",
+      "summary": "An open-weight Mixture-of-Experts model featuring 3B active parameters, native 1M-token context, and multimodal input handling for text, images, and video.",
       "link": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
-      "summary": "A massive 2.74T parameter open-weight MoE model featuring 66B active parameters, 1M context, and SSD offloading for efficient high-throughput serving.",
-      "link": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/",
-      "source": "MarkTechPost"
-    },
-    {
-      "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
-      "summary": "Google's 26B MoE medical model brings advanced clinical reasoning and offline mobile deployment capabilities to healthcare builders.",
-      "link": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
+      "title": "Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model",
+      "summary": "Cohere launched an Apache 2.0 open-weight 2B speech model with word timestamps alongside a lightning-fast 450M Nano variant built for edge device deployments.",
+      "link": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/",
       "source": "MarkTechPost"
     }
   ],
   "tools": [
     {
-      "title": "TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates",
-      "summary": "A Rust-based trace evaluation protocol that standardizes agent workspaces and applies structured graph-integrity checks to catch silent failures.",
-      "link": "https://arxiv.org/abs/2612.08011",
-      "source": "arXiv cs.AI"
-    },
-    {
-      "title": "Introducing Tool Retrieval in the Gemini API",
-      "summary": "Gives agent developers seamless access to hundreds of registered tools while dramatically reducing token consumption via dynamic preview retrieval.",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "summary": "Developers can now leverage their Google AI Ultra plan with Gemini 4 across popular coding agent environments like Vercel fx, Hermes Agent, and OpenCode.",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
       "source": "Google AI Blog"
     },
     {
-      "title": "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases",
-      "summary": "A Python and Rust engine that turns enterprise relational tables into an on-disk graph to train GNNs directly on massive NVMe datasets.",
-      "link": "https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/",
-      "source": "MarkTechPost"
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "summary": "Enables developers to dynamically update system instructions and tools mid-conversation while fully preserving their active prompt cache.",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "Google AI Blog"
+    },
+    {
+      "title": "Introducing Tool Retrieval in the Gemini API",
+      "summary": "A new preview feature that gives autonomous agents efficient access to hundreds of tools while dramatically reducing token consumption.",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+      "source": "Google AI Blog"
     }
   ],
   "companies": [
     {
-      "title": "OpenAI and Salesforce Expand Partnership for Enterprise Workflows",
-      "summary": "Sales, marketing, and revenue operations workflows are brought directly into ChatGPT and custom dots through an updated integration.",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT",
+      "summary": "Integrates key sales, marketing, and revenue operations workflows directly into ChatGPT and enterprise plugin dots.",
       "link": "https://openai.com/index/expanding-our-salesforce-partnership",
       "source": "OpenAI News"
     },
     {
-      "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
-      "summary": "An Apache 2.0 time series foundation model family up to 1.5B parameters that supports zero-shot forecasting and plain-text steering notes.",
-      "link": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
-      "source": "MarkTechPost"
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "summary": "Strengthens chat safety infrastructure with preemptive in-chat warnings and temporary account pauses to protect users.",
+      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "OpenAI News"
     },
     {
-      "title": "OpenAI and Anthropic Issue Joint Statement on Post-Quantum Cryptography",
-      "summary": "AI labs unite to report web cryptography vulnerabilities and urge rapid industry adoption of NIST's post-quantum standards.",
-      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "title": "Expanding AI access for California’s public servants",
+      "summary": "Provides eligible state and local government agencies with waived platform fees and discounted usage for ChatGPT Enterprise.",
+      "link": "https://openai.com/index/expanding-ai-access-california-government",
       "source": "OpenAI News"
     }
   ],
   "learning": [
     {
       "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "summary": "Registration is open for a practical 5-day intensive course co-developed by Google and Kaggle focused on advanced AI model evaluation techniques.",
+      "summary": "Registration is now open for a rigorous 5-day educational course created by Google and Kaggle focused on advanced AI evaluation methods.",
       "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
       "source": "Google AI Blog"
     },
     {
-      "title": "The Generative AI Recommender Report 2026",
-      "summary": "A comprehensive landscape report detailing semantic IDs, reinforcement learning, and single-model serving architectures across top production systems.",
-      "link": "https://www.marktechpost.com/2026/12/02/generative-ai-recommender-report-2026/",
-      "source": "MarkTechPost"
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX",
+      "summary": "A hands-on engineering guide detailing rapid prototyping hacks using small language models on local enterprise hardware.",
+      "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "source": "Hugging Face Blog"
     },
     {
-      "title": "The Riemann Proof Atlas: Organizing a Distributed Human Audit",
-      "summary": "An open infrastructure and guide designed to help mathematicians collaboratively audit Claude's 300,000-line formal Lean proof of the Riemann hypothesis.",
-      "link": "https://arxiv.org/abs/2612.08225",
-      "source": "arXiv cs.AI"
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "summary": "An educational walkthrough on using compact vision-language models for clean, local pipeline conversion of enterprise documents.",
+      "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "source": "Hugging Face Blog"
     }
   ]
 }
