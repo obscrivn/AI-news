@@ -1,108 +1,108 @@
 {
-  "lastUpdated": "2026-12-12T05:00:00Z",
+  "lastUpdated": "2026-12-13T05:00:00Z",
   "highlights": [
-    "OpenAI unveiled GPT-6.3 Astra, its new flagship model alongside major security integrations like GPT-6 Cyber used by Mozilla to surface 146 Firefox bugs.",
-    "Google announced Gemini 4 Live with a breakthrough 0.39s voice latency, bringing real-time conversational capabilities and deep ecosystem expansion.",
-    "Open-source model releases accelerate, featuring Thinking Machines' Inkling 2 Mini Base (26.4B MoE) and Zyphra's ZAYA1.5-8B-Diffusion model achieving 2.1x faster decoding."
+    "OpenAI launched GPT-6.3 Astra with persistent reasoning and strong terminal performance at flat API pricing.",
+    "Cloud infrastructure and open-weight ecosystems expanded significantly with Cloudflare's Clef 2 decision model and MiniMax's open-source MFlashKV NVMe engine.",
+    "Major developer and enterprise frameworks advanced, including Meta transitioning Velox to neutral governance and Google introducing advanced Gemini API and evaluation programs."
   ],
   "agents": [
     {
-      "title": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code",
-      "summary": "AutoSim is an open-source framework where coding agents write readable physics simulators directly from raw physical data, outperforming existing systems on multiple datasets.",
+      "title": "Sakana AI AutoSim",
+      "summary": "An open-source framework enabling coding agents to write readable physics simulators directly from physical data, achieving top-tier accuracy across multiple test datasets.",
       "link": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks",
-      "summary": "Muse Ember 1.1 delivers high efficiency for agent subtasks, scoring 41 on the Artificial Analysis Intelligence Index while dropping long-prompt surcharges.",
+      "title": "Meta Muse Ember 1.1",
+      "summary": "A highly cost-effective small language model designed specifically for agent subtasks, dropping long-prompt surcharges and optimizing performance for complex pipelines.",
       "link": "https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "summary": "IBM Research details CUGA, an asynchronous agent framework capable of autonomous background execution, monitoring, and proactive reporting.",
+      "title": "CUGA Agents That Wake Up",
+      "summary": "An exploration of autonomous agent loops from IBM Research detailing how agents can actively listen, execute, and report back in asynchronous environments.",
       "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
       "source": "Hugging Face Blog"
     }
   ],
   "models": [
     {
-      "title": "Introducing GPT‑6.3 Astra",
-      "summary": "OpenAI introduced its new flagship multimodal model, GPT-6.3 Astra, designed to handle the most demanding enterprise workflows and complex reasoning tasks.",
-      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source": "OpenAI News"
-    },
-    {
-      "title": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model",
-      "summary": "A 26.4B looped Mixture-of-Experts pretrained checkpoint released under Apache 2.0 on Hugging Face to accelerate post-training and character research.",
-      "link": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/",
+      "title": "OpenAI GPT-6.3 Astra",
+      "summary": "OpenAI's new flagship coding and design model features a 24-hour persistent reasoning mode and achieves 67.3% on Terminal-Bench 4.1 while maintaining baseline API pricing.",
+      "link": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency",
-      "summary": "Google DeepMind's Gemini 4 Live delivers real-time voice interactions with a 0.39s time-to-first-audio latency across more than 70 languages.",
-      "link": "https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/",
+      "title": "Cloudflare Clef 2",
+      "summary": "An open-weight Apache 2.0 decision model built on a Qwen4 MoE backbone that processes text, JSON, and up to 32 images, outputting probabilistic scores instead of conversational text.",
+      "link": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
+      "source": "MarkTechPost"
+    },
+    {
+      "title": "Cohere Transcribe 2.0",
+      "summary": "A 2B open-weight speech recognition model offering word timestamps across 14 languages, alongside a compact 450M Nano variant built for high-throughput edge and data center deployment.",
+      "link": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/",
       "source": "MarkTechPost"
     }
   ],
   "tools": [
     {
-      "title": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed",
-      "summary": "MFlashKV is a GPU-driven NVMe engine serving sparse-attention KV cache from SSDs, matching all-HBM throughput up to 53.8K tokens/s on agent traces.",
+      "title": "MiniMax MFlashKV",
+      "summary": "An open-source GPU-driven NVMe engine that serves sparse-attention KV caches directly from SSDs at speeds matching traditional HBM memory architectures.",
       "link": "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance",
-      "summary": "Meta contributed its high-performance C++ execution engine, Velox, to the Linux Foundation, backed by an industry consortium including Google, Microsoft, and NVIDIA.",
+      "title": "Meta Velox Neutral Governance",
+      "summary": "Meta transitioned its high-performance C++ execution engine to a newly formed Linux Foundation framework, backed by major tech enterprises to standardize Presto C++ and Apache Gluten.",
       "link": "https://www.marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "summary": "Hugging Face released high-performance infrastructure integrations enabling petabyte-scale streaming data copies directly from Amazon S3 into HF Buckets.",
-      "link": "https://huggingface.co/blog/hf-s3ream",
-      "source": "Hugging Face Blog"
+      "title": "Gemini API Mid-Conversation Updates",
+      "summary": "Google's updated developer API features allow real-time updates to system instructions and tools mid-conversation without invalidating prompt cache states.",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "Google AI Blog"
     }
   ],
   "companies": [
     {
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "summary": "Mozilla leveraged OpenAI's specialized security model to autonomously discover 146 browser vulnerabilities within a three-week testing window.",
-      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "title": "OpenAI Housing Accelerator Commitment",
+      "summary": "OpenAI committed up to $100 million in loans to the San Francisco Housing Accelerator Fund to break ground on stalled local housing projects.",
+      "link": "https://openai.com/index/investing-in-san-francisco-housing",
       "source": "OpenAI News"
     },
     {
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "summary": "Sierra utilized OpenAI Codex to accelerate internal engineering workflows, successfully compressing three months of development tasks into a 48-hour sprint.",
-      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "source": "OpenAI News"
+      "title": "Google Verify AI API and SynthID Updates",
+      "summary": "Google updated its SynthID Detector to natively verify C2PA Content Credentials and launched the Verify AI API to bolster provenance tracking for media.",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "source": "Google AI Blog"
     },
     {
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "summary": "Perplexity details its engineering stack, utilizing advanced frontier models and Codex integrations to scale its production search and security infrastructures.",
-      "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "source": "OpenAI News"
+      "title": "Petabyte-Scale Streaming from Amazon S3 to Hugging Face",
+      "summary": "New pipeline capabilities enable direct petabyte-scale data streaming from Amazon S3 into Hugging Face Buckets, smoothing enterprise-scale model training workflows.",
+      "link": "https://huggingface.co/blog/hf-s3ream",
+      "source": "Hugging Face Blog"
     }
   ],
   "learning": [
     {
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "summary": "Registration opened for a comprehensive 5-day intensive course co-developed by Google and Kaggle focused on state-of-the-art AI evaluation methodologies.",
+      "title": "Google & Kaggle AI Evaluation Intensive",
+      "summary": "Registration opened for a comprehensive 5-day intensive course co-hosted by Google and Kaggle designed to upskill developers on modern AI evaluation methodologies.",
       "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
       "source": "Google AI Blog"
     },
     {
-      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX",
-      "summary": "A hands-on hackathon guide and tutorial highlighting rapid prototyping workflows using compact language models on enterprise workstation hardware.",
-      "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "source": "Hugging Face Blog"
+      "title": "Human Rights Defenders AI Security Guide",
+      "summary": "OpenAI published targeted educational resources for human rights organizations on securing accounts, managing sensitive data safely, and executing privacy best practices.",
+      "link": "https://openai.com/index/honoring-human-rights-defenders",
+      "source": "OpenAI News"
     },
     {
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "summary": "A developer guide demonstrating how to update system instructions and tools mid-execution while retaining prompt cache efficiency.",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "source": "Google AI Blog"
+      "title": "Training the Next Olmo with Google Cloud TPUs",
+      "summary": "An in-depth technical walkthrough detailing the infrastructure setups and methodologies used to train cutting-edge open models on Google Cloud TPU architectures.",
+      "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source": "Hugging Face Blog"
     }
   ]
 }
