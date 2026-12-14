@@ -1,107 +1,107 @@
 {
-  "lastUpdated": "2026-12-13T05:00:00Z",
+  "lastUpdated": "2026-12-13T18:00:00.000Z",
   "highlights": [
-    "OpenAI launched GPT-6.3 Astra with persistent reasoning and strong terminal performance at flat API pricing.",
-    "Cloud infrastructure and open-weight ecosystems expanded significantly with Cloudflare's Clef 2 decision model and MiniMax's open-source MFlashKV NVMe engine.",
-    "Major developer and enterprise frameworks advanced, including Meta transitioning Velox to neutral governance and Google introducing advanced Gemini API and evaluation programs."
+    "OpenAI launched GPT-6.3 Astra with 24-hour persistent reasoning and superior coding benchmarks while maintaining price parity.",
+    "Google DeepMind and major open-source groups released advanced models including AlphaFold Kinome and Bienenelfe-Mini.",
+    "Ecosystem tooling advanced rapidly with new infrastructure updates like Cloudflare's Clef 2 decision model and Meta's Velox neutral governance."
   ],
   "agents": [
     {
-      "title": "Sakana AI AutoSim",
-      "summary": "An open-source framework enabling coding agents to write readable physics simulators directly from physical data, achieving top-tier accuracy across multiple test datasets.",
+      "title": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code",
+      "summary": "AutoSim is an open-source framework where coding agents write readable physics simulators from raw data, achieving top-tier accuracy across multiple test suites.",
       "link": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Meta Muse Ember 1.1",
-      "summary": "A highly cost-effective small language model designed specifically for agent subtasks, dropping long-prompt surcharges and optimizing performance for complex pipelines.",
-      "link": "https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/",
-      "source": "MarkTechPost"
-    },
-    {
-      "title": "CUGA Agents That Wake Up",
-      "summary": "An exploration of autonomous agent loops from IBM Research detailing how agents can actively listen, execute, and report back in asynchronous environments.",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "summary": "IBM Research introduces CUGA agents on Hugging Face, showcasing systems that listen, act autonomously, and report back efficiently.",
       "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
       "source": "Hugging Face Blog"
+    },
+    {
+      "title": "Google AI Ultra Plan Integration with Coding Agents",
+      "summary": "Google expands Gemini 4 accessibility, letting developers use their Ultra plans inside advanced coding agents like Amp, Vercel fx, and OpenCode.",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "source": "Google AI Blog"
     }
   ],
   "models": [
     {
-      "title": "OpenAI GPT-6.3 Astra",
-      "summary": "OpenAI's new flagship coding and design model features a 24-hour persistent reasoning mode and achieves 67.3% on Terminal-Bench 4.1 while maintaining baseline API pricing.",
+      "title": "OpenAI Releases GPT-6.3 Astra",
+      "summary": "OpenAI's new flagship model for professional coding and design features a 24-hour persistent reasoning mode and impressive Terminal-Bench performance at existing price points.",
       "link": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Cloudflare Clef 2",
-      "summary": "An open-weight Apache 2.0 decision model built on a Qwen4 MoE backbone that processes text, JSON, and up to 32 images, outputting probabilistic scores instead of conversational text.",
-      "link": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
+      "title": "Google DeepMind Releases AlphaFold Kinome",
+      "summary": "AlphaFold Kinome provides 154.7M kinase signaling predictions across 6 species in the AlphaFold Database, accelerating biological discovery.",
+      "link": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Cohere Transcribe 2.0",
-      "summary": "A 2B open-weight speech recognition model offering word timestamps across 14 languages, alongside a compact 450M Nano variant built for high-throughput edge and data center deployment.",
-      "link": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/",
+      "title": "Aleph Alpha Releases Bienenelfe-Mini",
+      "summary": "An 11.9B English-German MoE model featuring 0.65B active parameters, designed to run efficiently on a single GPU under the Apache 2.0 license.",
+      "link": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/",
       "source": "MarkTechPost"
     }
   ],
   "tools": [
     {
-      "title": "MiniMax MFlashKV",
-      "summary": "An open-source GPU-driven NVMe engine that serves sparse-attention KV caches directly from SSDs at speeds matching traditional HBM memory architectures.",
-      "link": "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/",
+      "title": "Cloudflare Releases Clef 2 Decision Model",
+      "summary": "Clef 2 is an open-weight Apache 2.0 decision model on Workers AI that ingests multi-modal data and outputs direct probabilities for high-throughput tasks.",
+      "link": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Meta Velox Neutral Governance",
-      "summary": "Meta transitioned its high-performance C++ execution engine to a newly formed Linux Foundation framework, backed by major tech enterprises to standardize Presto C++ and Apache Gluten.",
-      "link": "https://www.marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation/",
-      "source": "MarkTechPost"
-    },
-    {
-      "title": "Gemini API Mid-Conversation Updates",
-      "summary": "Google's updated developer API features allow real-time updates to system instructions and tools mid-conversation without invalidating prompt cache states.",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "source": "Google AI Blog"
-    }
-  ],
-  "companies": [
-    {
-      "title": "OpenAI Housing Accelerator Commitment",
-      "summary": "OpenAI committed up to $100 million in loans to the San Francisco Housing Accelerator Fund to break ground on stalled local housing projects.",
-      "link": "https://openai.com/index/investing-in-san-francisco-housing",
-      "source": "OpenAI News"
-    },
-    {
-      "title": "Google Verify AI API and SynthID Updates",
-      "summary": "Google updated its SynthID Detector to natively verify C2PA Content Credentials and launched the Verify AI API to bolster provenance tracking for media.",
+      "title": "Google Updates SynthID Detector and Launches Verify AI API",
+      "summary": "Google enhances its SynthID watermarking detector to verify C2PA Content Credentials programmatically via a new developer API.",
       "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
       "source": "Google AI Blog"
     },
     {
-      "title": "Petabyte-Scale Streaming from Amazon S3 to Hugging Face",
-      "summary": "New pipeline capabilities enable direct petabyte-scale data streaming from Amazon S3 into Hugging Face Buckets, smoothing enterprise-scale model training workflows.",
+      "title": "Petabyte-Scale Streaming Copy from Amazon S3 to Hugging Face Buckets",
+      "summary": "Hugging Face introduces hf-s3ream, enabling ultra-fast petabyte-scale data transfers directly from S3 to speed up distributed model training.",
       "link": "https://huggingface.co/blog/hf-s3ream",
       "source": "Hugging Face Blog"
     }
   ],
+  "companies": [
+    {
+      "title": "Meta Moves Velox C++ Execution Engine to Neutral Governance",
+      "summary": "Meta transitions its open-source C++ execution engine to a newly formed Linux Foundation body backed by industry giants like Google, Microsoft, and NVIDIA.",
+      "link": "https://www.marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation/",
+      "source": "MarkTechPost"
+    },
+    {
+      "title": "OpenAI Commits Up to $100 Million for San Francisco Housing",
+      "summary": "OpenAI is investing in the San Francisco Housing Accelerator Fund to help stalled housing developments break ground locally.",
+      "link": "https://openai.com/index/investing-in-san-francisco-housing",
+      "source": "OpenAI News"
+    },
+    {
+      "title": "Google and American Farm Bureau Partner to Support U.S. Farmers",
+      "summary": "Google teams up with the American Farm Bureau Federation to back rural tech startups and deliver no-cost AI training to farmers.",
+      "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "source": "Google AI Blog"
+    }
+  ],
   "learning": [
     {
-      "title": "Google & Kaggle AI Evaluation Intensive",
-      "summary": "Registration opened for a comprehensive 5-day intensive course co-hosted by Google and Kaggle designed to upskill developers on modern AI evaluation methodologies.",
+      "title": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
+      "summary": "A comprehensive deep dive detailing pretraining, SFT, preference optimization, and RL pipelines using production numbers from Llama 3 and DeepSeek.",
+      "link": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/",
+      "source": "MarkTechPost"
+    },
+    {
+      "title": "Join Google and Kaggle’s New AI Evaluation Intensive",
+      "summary": "Registration opens for a new 5-day intensive educational course built by Google and Kaggle to upskill developers in rigorous AI evaluation.",
       "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
       "source": "Google AI Blog"
     },
     {
-      "title": "Human Rights Defenders AI Security Guide",
-      "summary": "OpenAI published targeted educational resources for human rights organizations on securing accounts, managing sensitive data safely, and executing privacy best practices.",
-      "link": "https://openai.com/index/honoring-human-rights-defenders",
-      "source": "OpenAI News"
-    },
-    {
-      "title": "Training the Next Olmo with Google Cloud TPUs",
-      "summary": "An in-depth technical walkthrough detailing the infrastructure setups and methodologies used to train cutting-edge open models on Google Cloud TPU architectures.",
-      "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "title": "The Open Data Behind Nemotron Models",
+      "summary": "An exhaustive Hugging Face guide breaking down the open datasets and curation methodologies used to train NVIDIA's Nemotron model series.",
+      "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
       "source": "Hugging Face Blog"
     }
   ]
