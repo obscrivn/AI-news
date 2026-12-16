@@ -1,107 +1,108 @@
 {
-  "lastUpdated": "2026-12-16T12:00:00Z",
+  "lastUpdated": "2026-12-16T18:00:00Z",
   "highlights": [
-    "Enterprise agentic workflows advance rapidly with the release of multimodal desktop integration tools like OpenAI Skydive and new guardrail infrastructure.",
-    "Major model releases like OpenAI GPT-6.3 Astra and DeepSeek-V4.1-Flash redefine the performance bar for developer tools and coding benchmarks."
+    "AI agents gain advanced desktop computer-use and OS navigation capabilities through major releases like OpenAI Skydive and DeepSeek's updated V4.1-Flash.",
+    "Hardware-efficient and decision-optimized models such as NVIDIA's Nemotron 3.5 Decision and Genmo's Mochi 2 are transforming robotic control and edge automation.",
+    "Infrastructure developments accelerate with Hugging Face's release of tokenizers v1.0.0 and Google's mid-conversation instruction updates for the Gemini API."
   ],
   "agents": [
     {
-      "title": "OpenAI Skydive",
-      "summary": "Brings real-time screen-streaming voice and text computer use to ChatGPT on macOS, drastically accelerating OSWorld task execution.",
+      "title": "OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac",
+      "summary": "OpenAI introduces a desktop mode for macOS that streams live screen video to the model, allowing it to execute OSWorld tasks via voice and text prompts in record time.",
       "link": "https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Alibaba OpenGuardrail",
-      "summary": "An open-source service that turns agent-submitted evidence into ALLOW or DENY decisions to securely gate MCP tool calls and sensitive file operations.",
-      "link": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
-      "source": "MarkTechPost"
-    },
-    {
-      "title": "SkillRefiner",
-      "summary": "An offline method that refines deployed agent skills from historical execution traces and outcomes, cutting token costs significantly.",
-      "link": "https://arxiv.org/abs/2612.22969",
-      "source": "arXiv cs.AI"
-    }
-  ],
-  "models": [
-    {
-      "title": "OpenAI GPT-6.3 Astra",
-      "summary": "New flagship model for professional work and coding, featuring a 24-hour persistent reasoning mode and impressive Terminal-Bench performance at existing pricing.",
-      "link": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
-      "source": "MarkTechPost"
-    },
-    {
-      "title": "DeepSeek-V4.1-Flash-1214",
-      "summary": "MIT-licensed update introducing native desktop computer use and parallel tool calls, pushing Terminal-Bench scores higher at unchanged API prices.",
+      "title": "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls",
+      "summary": "An MIT-licensed update to DeepSeek V4.1-Flash introduces native desktop computer use and parallel tool calling, massively improving Terminal-Bench performance at unchanged API costs.",
       "link": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Genmo Mochi 2",
-      "summary": "A massive 45B world model designed to simulate robots and control them zero-shot in real-time on high-performance accelerators.",
+      "title": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
+      "summary": "Alibaba releases an open-source guardrail service designed to evaluate agent-submitted evidence and securely gate MCP tool calls, file deletions, and production rollouts.",
+      "link": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
+      "source": "MarkTechPost"
+    }
+  ],
+  "models": [
+    {
+      "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
+      "summary": "NVIDIA launches an open 8B decision model optimized for AI agents, returning option probabilities in a single forward pass to power high-speed agentic loops.",
+      "link": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/",
+      "source": "MarkTechPost"
+    },
+    {
+      "title": "Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs",
+      "summary": "Google unveils Lyria 4, enabling developers to edit stems, sections, and lyrics without full song regeneration, producing tracks up to 5 minutes long via the Gemini API.",
+      "link": "https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/",
+      "source": "MarkTechPost"
+    },
+    {
+      "title": "Genmo Introduces Mochi 2: A 45B World Model for Robot Control",
+      "summary": "Genmo introduces a 45B world model capable of simulating and controlling robots zero-shot with real-time pipelined execution on enterprise hardware.",
       "link": "https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/",
       "source": "MarkTechPost"
     }
   ],
   "tools": [
     {
-      "title": "Diffusers.js",
-      "summary": "Enables local image, video, and music generation directly inside web browsers using Hugging Face technologies.",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "summary": "Hugging Face releases v1.0.0 of its tokenizers library, delivering major speed and correctness improvements for ML pipelines across all platforms.",
+      "link": "https://huggingface.co/blog/tokenizers-v1-release",
+      "source": "Hugging Face Blog"
+    },
+    {
+      "title": "Introducing Diffusers.js: Local image, video and music generation in your browser",
+      "summary": "Hugging Face launches Diffusers.js, enabling developers to run local image, video, and music generation models directly inside web browsers.",
       "link": "https://huggingface.co/blog/diffusersjs",
       "source": "Hugging Face Blog"
     },
     {
-      "title": "Phonon TTS Mini Models",
-      "summary": "Open-source text-to-speech models compressed down to a tiny 12 MB to 22 MB footprint while supporting multiple languages.",
-      "link": "https://huggingface.co/blog/phonon-small",
-      "source": "Hugging Face Blog"
-    },
-    {
-      "title": "Hugging Face S3ream",
-      "summary": "Supports petabyte-scale streaming data copies directly from Amazon S3 to Hugging Face Buckets for streamlined pipeline management.",
-      "link": "https://huggingface.co/blog/hf-s3ream",
-      "source": "Hugging Face Blog"
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "summary": "Google updates the Gemini API to allow dynamic updating of system instructions and tools mid-conversation while fully preserving prompt caches.",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "Google AI Blog"
     }
   ],
   "companies": [
     {
-      "title": "Google Flow Agent Preview",
-      "summary": "Google Flow agent enters experimental preview for AI Ultra, allowing teams to turn raw briefs into finished multi-shot videos within a unified workspace.",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "source": "Google AI Blog"
-    },
-    {
-      "title": "OpenAI San Francisco Housing Investment",
-      "summary": "OpenAI commits up to $100 million in loans to the Housing Accelerator Fund to help stalled housing projects in San Francisco break ground.",
-      "link": "https://openai.com/index/investing-in-san-francisco-housing",
+      "title": "Introducing GPT-6.3 Astra",
+      "summary": "OpenAI unveils GPT-6.3 Astra as its new flagship model built to handle complex enterprise engineering, analytical, and automated workloads.",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
       "source": "OpenAI News"
     },
     {
-      "title": "Google SynthID Detector Updates",
-      "summary": "Google updates SynthID to check C2PA Content Credentials and launches the Verify AI API for enhanced content provenance tracking.",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "Google announces Gemini Titanium, a specialized frontier cybersecurity model designed to deliver state-of-the-art performance for defensive operations.",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "source": "Google AI Blog"
+    },
+    {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "summary": "Mozilla shares production case study details on utilizing GPT-6 Cyber to uncover 146 Firefox vulnerabilities within a strict three-week security audit.",
+      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI News"
     }
   ],
   "learning": [
     {
-      "title": "AI Evaluation Intensive Course",
-      "summary": "Google and Kaggle launch a new 5-day intensive educational course focused on robust AI evaluation methodologies and metrics.",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "summary": "Google and Kaggle open registration for a comprehensive 5-day intensive course focusing on rigorous AI model evaluation methodologies.",
       "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
       "source": "Google AI Blog"
     },
     {
-      "title": "How LLMs Are Trained: A Step-by-Step Guide",
-      "summary": "Comprehensive architectural guide covering pretraining, SFT, preference optimization, and RL with production metrics from leading models.",
+      "title": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
+      "summary": "A deep-dive technical guide breaking down the two-phase training lifecycle of LLMs, incorporating metrics and sizing numbers from Llama 3, Chinchilla, and DeepSeek.",
       "link": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/",
       "source": "MarkTechPost"
     },
     {
-      "title": "AI Economy ATLAS Data Insights",
-      "summary": "New empirical data and studies breaking down how AI interactions span occupations and shape enterprise productivity trends.",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-      "source": "Google AI Blog"
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "summary": "An educational breakdown analyzing communication topologies and structural strategies for orchestrating multi-agent collaboration swarms effectively.",
+      "link": "https://huggingface.co/blog/training-swarms-part-2",
+      "source": "Hugging Face Blog"
     }
   ]
 }
