@@ -1,108 +1,107 @@
 {
-  "lastUpdated": "2026-12-15T08:00:00Z",
+  "lastUpdated": "2026-12-16T12:00:00Z",
   "highlights": [
-    "OpenAI introduced GPT-6.3 Astra featuring 24-hour persistent reasoning and desktop automation via Skydive, setting new capability baselines on Terminal-Bench 4.1.",
-    "Open-weight agentic capabilities expanded rapidly with DeepSeek-V4.1-Flash adding native computer use and Cloudflare launching the Clef 2 MoE decision model on Workers AI.",
-    "New benchmarks and toolsets focus on agent operational safety, including CloudGym for shared AWS cloud management and ReCast for ultra-low-bit model quantization."
+    "Enterprise agentic workflows advance rapidly with the release of multimodal desktop integration tools like OpenAI Skydive and new guardrail infrastructure.",
+    "Major model releases like OpenAI GPT-6.3 Astra and DeepSeek-V4.1-Flash redefine the performance bar for developer tools and coding benchmarks."
   ],
   "agents": [
     {
-      "title": "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls",
-      "summary": "DeepSeek released an MIT-licensed update enabling desktop computer operation and parallel tool calling, improving Terminal-Bench 4.1 scores from 39.2 to 61.1 at standard API pricing.",
-      "link": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/",
+      "title": "OpenAI Skydive",
+      "summary": "Brings real-time screen-streaming voice and text computer use to ChatGPT on macOS, drastically accelerating OSWorld task execution.",
+      "link": "https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/",
       "source": "MarkTechPost"
     },
     {
-      "title": "OpenAI Introduces Skydive for Real-Time Mac Operations",
-      "summary": "OpenAI unveiled Skydive, allowing ChatGPT to visually inspect and control macOS desktop environments in real time via voice and text instructions.",
-      "link": "https://openai.com/index/meet-skydive",
-      "source": "OpenAI News"
+      "title": "Alibaba OpenGuardrail",
+      "summary": "An open-source service that turns agent-submitted evidence into ALLOW or DENY decisions to securely gate MCP tool calls and sensitive file operations.",
+      "link": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
+      "source": "MarkTechPost"
     },
     {
-      "title": "CloudGym: Benchmark for AI Agents Managing Shared Cloud Infrastructure",
-      "summary": "Researchers introduced CloudGym to evaluate AI agents in live AWS environments with concurrent users, highlighting coordination gaps where top models dropped from 97.1% to 34.3% success.",
-      "link": "https://arxiv.org/abs/2612.19067",
+      "title": "SkillRefiner",
+      "summary": "An offline method that refines deployed agent skills from historical execution traces and outcomes, cutting token costs significantly.",
+      "link": "https://arxiv.org/abs/2612.22969",
       "source": "arXiv cs.AI"
     }
   ],
   "models": [
     {
-      "title": "OpenAI Releases Flagship GPT-6.3 Astra",
-      "summary": "OpenAI launched GPT-6.3 Astra, featuring a 24-hour persistent reasoning mode and reaching 67.3% on Terminal-Bench 4.1 while maintaining previous generation API pricing.",
+      "title": "OpenAI GPT-6.3 Astra",
+      "summary": "New flagship model for professional work and coding, featuring a 24-hour persistent reasoning mode and impressive Terminal-Bench performance at existing pricing.",
       "link": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Aleph Alpha Releases Bienenelfe-Mini MoE Model",
-      "summary": "Aleph Alpha released an Apache 2.0-licensed 11.9B English-German MoE model featuring only 0.65B active parameters, optimized to run on a single consumer GPU.",
-      "link": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/",
+      "title": "DeepSeek-V4.1-Flash-1214",
+      "summary": "MIT-licensed update introducing native desktop computer use and parallel tool calls, pushing Terminal-Bench scores higher at unchanged API prices.",
+      "link": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Sphota-240M: Meaning-First Language Modelling at Sub-Billion Scale",
-      "summary": "Sphota-240M demonstrates explicit computational state modeling, outperforming models nearly three times its size across 16 standard benchmarks with minimal memory footprints.",
-      "link": "https://arxiv.org/abs/2612.19228",
-      "source": "arXiv cs.AI"
+      "title": "Genmo Mochi 2",
+      "summary": "A massive 45B world model designed to simulate robots and control them zero-shot in real-time on high-performance accelerators.",
+      "link": "https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/",
+      "source": "MarkTechPost"
     }
   ],
   "tools": [
     {
-      "title": "Gemini API Adds Mid-Conversation System Instruction Updates",
-      "summary": "Google introduced real-time prompt instruction and tool modifications during ongoing Gemini API conversations while retaining existing prompt cache state.",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "source": "Google AI Blog"
+      "title": "Diffusers.js",
+      "summary": "Enables local image, video, and music generation directly inside web browsers using Hugging Face technologies.",
+      "link": "https://huggingface.co/blog/diffusersjs",
+      "source": "Hugging Face Blog"
     },
     {
-      "title": "ReCast: Weight Shaping for Ultra-Low-Bit Quantization",
-      "summary": "ReCast introduces block-wise error-compensating weight shaping that enables accurate 2-bit and 3-bit scalar model quantization without requiring end-to-end retraining.",
-      "link": "https://arxiv.org/abs/2612.19368",
-      "source": "arXiv cs.AI"
+      "title": "Phonon TTS Mini Models",
+      "summary": "Open-source text-to-speech models compressed down to a tiny 12 MB to 22 MB footprint while supporting multiple languages.",
+      "link": "https://huggingface.co/blog/phonon-small",
+      "source": "Hugging Face Blog"
     },
     {
-      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Code",
-      "summary": "IBM and Hugging Face released a framework to compile natural language inference requests directly into self-verifying programs to reduce silent execution errors.",
-      "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "title": "Hugging Face S3ream",
+      "summary": "Supports petabyte-scale streaming data copies directly from Amazon S3 to Hugging Face Buckets for streamlined pipeline management.",
+      "link": "https://huggingface.co/blog/hf-s3ream",
       "source": "Hugging Face Blog"
     }
   ],
   "companies": [
     {
-      "title": "Cloudflare Launches Clef 2 Open Decision Model on Workers AI",
-      "summary": "Cloudflare released Clef 2, an Apache 2.0 MoE decision model accepting multimodal inputs to output structured decision probabilities on Workers AI for $0.24 per million tokens.",
-      "link": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
-      "source": "MarkTechPost"
-    },
-    {
-      "title": "Google Updates SynthID Detector and Launches Verify AI API",
-      "summary": "Google expanded SynthID Detector to support C2PA Content Credentials verification alongside releasing the new public Verify AI API for enterprise watermarking validation.",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "title": "Google Flow Agent Preview",
+      "summary": "Google Flow agent enters experimental preview for AI Ultra, allowing teams to turn raw briefs into finished multi-shot videos within a unified workspace.",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
       "source": "Google AI Blog"
     },
     {
-      "title": "Ollive AI Integrates OpenAI Decisions API for AI Liability Governance",
-      "summary": "Ollive AI built an insurance risk verification layer for autonomous agents using OpenAI's Decisions API to flag regulatory and operational safety violations in real time.",
-      "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "title": "OpenAI San Francisco Housing Investment",
+      "summary": "OpenAI commits up to $100 million in loans to the Housing Accelerator Fund to help stalled housing projects in San Francisco break ground.",
+      "link": "https://openai.com/index/investing-in-san-francisco-housing",
       "source": "OpenAI News"
+    },
+    {
+      "title": "Google SynthID Detector Updates",
+      "summary": "Google updates SynthID to check C2PA Content Credentials and launches the Verify AI API for enhanced content provenance tracking.",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "source": "Google AI Blog"
     }
   ],
   "learning": [
     {
-      "title": "How LLMs Are Trained: From Raw Text to Reasoning Models",
-      "summary": "A detailed technical breakdown outlining the full pipeline of LLM creation, explaining pretraining mechanics, post-training SFT, preference optimization, and RL techniques.",
-      "link": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/",
-      "source": "MarkTechPost"
-    },
-    {
-      "title": "Google and Kaggle Launch 5-Day AI Evaluation Intensive",
-      "summary": "Google and Kaggle opened registration for an intensive hands-on course covering AI model evaluation metrics, benchmark construction, and alignment measurement.",
+      "title": "AI Evaluation Intensive Course",
+      "summary": "Google and Kaggle launch a new 5-day intensive educational course focused on robust AI evaluation methodologies and metrics.",
       "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
       "source": "Google AI Blog"
     },
     {
-      "title": "Benchmarking Agent Memory Retrieval with recall-eval",
-      "summary": "Hugging Face published a practical guide and evaluation tool designed to test and benchmark the accuracy of long-term memory retrieval implementations in AI agents.",
-      "link": "https://huggingface.co/blog/recall-eval",
-      "source": "Hugging Face Blog"
+      "title": "How LLMs Are Trained: A Step-by-Step Guide",
+      "summary": "Comprehensive architectural guide covering pretraining, SFT, preference optimization, and RL with production metrics from leading models.",
+      "link": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/",
+      "source": "MarkTechPost"
+    },
+    {
+      "title": "AI Economy ATLAS Data Insights",
+      "summary": "New empirical data and studies breaking down how AI interactions span occupations and shape enterprise productivity trends.",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "source": "Google AI Blog"
     }
   ]
 }
