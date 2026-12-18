@@ -1,107 +1,108 @@
 {
-  "lastUpdated": "2026-12-17T20:00:00Z",
+  "lastUpdated": "2026-12-18T16:00:00Z",
   "highlights": [
-    "Perplexity and Google push decision-making models into production pipelines, emphasizing probability outputs for rapid risk scoring and automation.",
-    "Open-weight architectural breakthroughs—such as Perplexity's Hydra 1 Flash and Boolean-based BoolGPT—dramatically reduce training and inference memory overhead."
+    "MoE architecture efficiency reaches new milestones with Mistral AI releasing Mistral 5 Flash and Nano, featuring up to 1M-token context windows optimized via NVIDIA co-pretraining.",
+    "Real-time multimodal capabilities accelerate rapidly with OpenAI releasing GPT-Live-1.2 for full-duplex video and Skydive for real-time macOS desktop operation.",
+    "Client-side AI capabilities expand significantly with HF Diffusers.js enabling local in-browser image, video, and audio synthesis without server infrastructure."
   ],
   "agents": [
     {
-      "title": "Alibaba Open-Sources OpenGuardrail for AI Agent Safety",
-      "summary": "OpenGuardrail evaluates agent-submitted evidence and executes ALLOW or DENY logic to safely gate MCP tool calls and sensitive production changes.",
-      "link": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
+      "title": "OpenAI Releases Skydive for Real-Time Mac Operating",
+      "summary": "Skydive allows ChatGPT to visually observe and autonomously operate macOS in real time via typed or voice commands, expanding computer-use agent capabilities.",
+      "link": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI News"
+    },
+    {
+      "title": "CopilotKit Releases OpenBot Enterprise Workspace",
+      "summary": "OpenBot provides an open-source enterprise agent workspace assigning each bot a sandboxed computer environment supporting custom LangChain, ADK, and Mastra agents.",
+      "link": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
       "source": "MarkTechPost"
     },
     {
-      "title": "AIDE: Autonomous Multi-Agent Framework for Inverse Structural Design",
-      "summary": "An agentic framework combining LLMs and VLMs to drive finite-element analysis loops, automating complex structural designs for stretchable electronics.",
-      "link": "https://arxiv.org/abs/2612.25217",
-      "source": "arXiv cs.AI"
-    },
-    {
-      "title": "SmolSwarm: Learning to Collaborate through Self-Distillation",
-      "summary": "Hugging Face explores multi-agent collaboration frameworks trained via self-distillation to streamline efficient task distribution.",
-      "link": "https://huggingface.co/blog/smolswarm",
-      "source": "Hugging Face Blog"
+      "title": "Google Flow Experimental Preview Introduces Multi-Shot Creative Agent",
+      "summary": "Google Flow introduces an AI Ultra preview agent designed to autonomously transform creative briefs into multi-shot finished video compositions in a unified workspace.",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "Google AI Blog"
     }
   ],
   "models": [
     {
-      "title": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
-      "summary": "A 321B parameter open-weight model featuring a 1M-token context and sparse 8-of-288 active expert routing tailored for cost-effective deep web research.",
-      "link": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/",
+      "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoEs",
+      "summary": "Mistral AI introduced open-weight Mixture-of-Experts models featuring 1M-token context windows co-pretrained with NVIDIA for hyper-efficient high-throughput inference.",
+      "link": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Google Releases Gemini Decision 2 Multimodal Model",
-      "summary": "A high-performance decision model that outputs probabilities instead of text, scoring 79 on the Artificial Analysis Decision Index.",
-      "link": "https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/",
-      "source": "MarkTechPost"
+      "title": "OpenAI Launches GPT-Live-1.2 with Full-Duplex Video Capabilities",
+      "summary": "GPT-Live-1.2 enables simultaneous video and audio streaming, allowing the API and ChatGPT to continuously process real-time visual streams while conversing.",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI News"
     },
     {
-      "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for Agents",
-      "summary": "An open 8B parameter decision model designed to deliver rapid per-option probabilities in a single forward pass for agent routing.",
-      "link": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/",
+      "title": "Google DeepMind Unveils EmbeddingGemma for Biomedicine",
+      "summary": "EmbeddingGemma maps medical images, clinical notes, and single-cell genomic data into a single 740M embedding space, outperforming MedSigLIP across 26 benchmark tasks.",
+      "link": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
       "source": "MarkTechPost"
     }
   ],
   "tools": [
     {
-      "title": "Tokenizers v1.0.0 Released by Hugging Face",
-      "summary": "A major production release focusing on extreme speed, correctness, and universal cross-language compatibility for tokenization pipelines.",
-      "link": "https://huggingface.co/blog/tokenizers-v1-release",
-      "source": "Hugging Face Blog"
-    },
-    {
-      "title": "Introducing Diffusers.js for Browser-Based Generation",
-      "summary": "Enables local, client-side inference for image, video, and music generation models directly inside modern web browsers.",
+      "title": "Hugging Face Releases Diffusers.js for Local Browser Generation",
+      "summary": "Diffusers.js enables developers to run image, video, and audio generative pipeline models entirely client-side inside modern web browsers using WebGPU.",
       "link": "https://huggingface.co/blog/diffusersjs",
       "source": "Hugging Face Blog"
     },
     {
-      "title": "Google Updates SynthID Detector with Verify AI API",
-      "summary": "Expanded detection tooling incorporating C2PA content credentials and an automated API endpoint for validating AI-generated media.",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "source": "Google AI Blog"
+      "title": "Hugging Face Releases Tokenizers v1.0.0",
+      "summary": "Tokenizers v1.0.0 delivers a major production milestone featuring optimized speed, cross-platform correctness, and lower memory overhead for text processing pipelines.",
+      "link": "https://huggingface.co/blog/tokenizers-v1-release",
+      "source": "Hugging Face Blog"
+    },
+    {
+      "title": "Acumen Framework Released to Optimize Package-Specific Agent Skills",
+      "summary": "Acumen introduces an iterative evaluation and optimization framework for building package-specific agent instructions that significantly boost agentic coding reliability.",
+      "link": "https://arxiv.org/abs/2612.27552",
+      "source": "arXiv cs.AI"
     }
   ],
   "companies": [
     {
-      "title": "OpenAI Introduces Skydive for Real-Time Mac Operation",
-      "summary": "Allows ChatGPT to visually inspect and directly operate macOS applications in real time based on typed or voice commands.",
-      "link": "https://openai.com/index/meet-skydive",
-      "source": "OpenAI News"
-    },
-    {
-      "title": "Google Expands Playground Globally to 30+ Countries",
-      "summary": "Brings browser-based game building and sharing capabilities to international users across 40+ languages without requiring code.",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "title": "Google Expands SynthID Detector and Launches Verify AI API",
+      "summary": "Google updated SynthID Detector to validate C2PA Content Credentials and launched the Verify AI API for enterprise digital content verification.",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
       "source": "Google AI Blog"
     },
     {
-      "title": "TypeSafe AI Launches Jev 1.16 Decision Model",
-      "summary": "Features long-term support guarantees through December 2028, compliance-ready workspaces, and HIPAA support endpoints.",
-      "link": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/",
-      "source": "MarkTechPost"
+      "title": "OpenAI Demonstrates Vulnerability Analysis with GPT-6 Cyber",
+      "summary": "OpenAI detailed its dynamic weird machine programming methodology used by GPT-6 Cyber to automate deep software vulnerability assessments.",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI News"
+    },
+    {
+      "title": "Meesho Integrates OpenAI Codex for Autonomous Pull Request Clearance",
+      "summary": "E-commerce platform Meesho implemented a Codex SDK system that autonomously evaluates, tests, and merges low-risk engineering pull requests without manual intervention.",
+      "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "source": "OpenAI News"
     }
   ],
   "learning": [
     {
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "summary": "An in-depth guide exploring the structural layout of AI model evaluations, metrics, and best practices for assessing downstream performance.",
-      "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "source": "Hugging Face Blog"
+      "title": "Top AI Decision Models in 2026 Benchmark & Ranking Guide",
+      "summary": "A comprehensive comparative breakdown evaluating 10 top decision models on inference speed, API cost, open weights, and task accuracy on the Decision Index.",
+      "link": "https://www.marktechpost.com/2026/12/16/best-ai-decision-models/",
+      "source": "MarkTechPost"
     },
     {
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "summary": "A comprehensive tutorial and technical guide on adapting foundation architectures for tabular data predictions and in-context learning.",
-      "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "source": "Hugging Face Blog"
+      "title": "Google AI Ultra Plan Developer Integration Guide for Coding Agents",
+      "summary": "An official developer guide outlining how to wire Google AI Ultra plan access into external coding environments like Amp, Vercel fx, OpenCode, and Pi.",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "source": "Google AI Blog"
     },
     {
-      "title": "Training the Next Olmo with Google Cloud TPUs",
-      "summary": "A detailed technical guide outlining large-scale model pretraining workflows using Google Cloud TPU infrastructure.",
-      "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "source": "Hugging Face Blog"
+      "title": "Google & Farm Bureau No-Cost AI Training & Startup Resources",
+      "summary": "A joint educational initiative providing no-cost AI training, hands-on labs, and technical support programs to rural founders and agricultural technical teams.",
+      "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "source": "Google AI Blog"
     }
   ]
 }
