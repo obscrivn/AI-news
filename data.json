@@ -1,108 +1,108 @@
 {
-  "lastUpdated": "2026-12-18T16:00:00Z",
+  "lastUpdated": "2026-12-19T12:00:00.000Z",
   "highlights": [
-    "MoE architecture efficiency reaches new milestones with Mistral AI releasing Mistral 5 Flash and Nano, featuring up to 1M-token context windows optimized via NVIDIA co-pretraining.",
-    "Real-time multimodal capabilities accelerate rapidly with OpenAI releasing GPT-Live-1.2 for full-duplex video and Skydive for real-time macOS desktop operation.",
-    "Client-side AI capabilities expand significantly with HF Diffusers.js enabling local in-browser image, video, and audio synthesis without server infrastructure."
+    "Liquid AI introduced ParaTTT, delivering a 7.3× speedup for test-time training layers and strong recall performance.",
+    "OpenAI expanded multimodal capabilities with GPT-Live-1.2, introducing full-duplex video to ChatGPT and the API.",
+    "Google DeepMind released EmbeddingGemma for Biomedicine, unifying medical image, text, and single-cell data mapping."
   ],
   "agents": [
     {
-      "title": "OpenAI Releases Skydive for Real-Time Mac Operating",
-      "summary": "Skydive allows ChatGPT to visually observe and autonomously operate macOS in real time via typed or voice commands, expanding computer-use agent capabilities.",
-      "link": "https://openai.com/index/meet-skydive",
-      "source": "OpenAI News"
-    },
-    {
-      "title": "CopilotKit Releases OpenBot Enterprise Workspace",
-      "summary": "OpenBot provides an open-source enterprise agent workspace assigning each bot a sandboxed computer environment supporting custom LangChain, ADK, and Mastra agents.",
+      "title": "CopilotKit OpenBot",
+      "summary": "An open-source agent workspace where every bot runs in its own sandboxed computer, allowing teams to self-host and plug in custom LangChain or Mastra agents.",
       "link": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Google Flow Experimental Preview Introduces Multi-Shot Creative Agent",
-      "summary": "Google Flow introduces an AI Ultra preview agent designed to autonomously transform creative briefs into multi-shot finished video compositions in a unified workspace.",
+      "title": "Perplexity Hydra 1 Flash",
+      "summary": "A 321B open-weight web research model designed to operate either independently or as a coordinated team of agents sharing the same weights.",
+      "link": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/",
+      "source": "MarkTechPost"
+    },
+    {
+      "title": "Google Flow Agent Preview",
+      "summary": "An experimental creative agent helping developers and creators turn text briefs into finished multi-shot videos within a unified workspace.",
       "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
       "source": "Google AI Blog"
     }
   ],
   "models": [
     {
-      "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoEs",
-      "summary": "Mistral AI introduced open-weight Mixture-of-Experts models featuring 1M-token context windows co-pretrained with NVIDIA for hyper-efficient high-throughput inference.",
-      "link": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
+      "title": "Liquid AI ParaTTT",
+      "summary": "A parallelized test-time training method that achieves 7.3× faster training than TTT-MLP while retaining high recall capabilities for document extraction tasks.",
+      "link": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
       "source": "MarkTechPost"
     },
     {
-      "title": "OpenAI Launches GPT-Live-1.2 with Full-Duplex Video Capabilities",
-      "summary": "GPT-Live-1.2 enables simultaneous video and audio streaming, allowing the API and ChatGPT to continuously process real-time visual streams while conversing.",
-      "link": "https://openai.com/index/introducing-gpt-live-1-2",
-      "source": "OpenAI News"
+      "title": "Meta Muse Realtime Voice",
+      "summary": "A low-cost speech-to-speech model priced at $0.02 per minute that enables concurrent background conversation while agents execute primary tasks.",
+      "link": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
+      "source": "MarkTechPost"
     },
     {
-      "title": "Google DeepMind Unveils EmbeddingGemma for Biomedicine",
-      "summary": "EmbeddingGemma maps medical images, clinical notes, and single-cell genomic data into a single 740M embedding space, outperforming MedSigLIP across 26 benchmark tasks.",
+      "title": "Google DeepMind EmbeddingGemma for Biomedicine",
+      "summary": "An open 740M multimodal embedding model mapping clinical text, medical images, and single-cell data into a unified vector space.",
       "link": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
       "source": "MarkTechPost"
     }
   ],
   "tools": [
     {
-      "title": "Hugging Face Releases Diffusers.js for Local Browser Generation",
-      "summary": "Diffusers.js enables developers to run image, video, and audio generative pipeline models entirely client-side inside modern web browsers using WebGPU.",
-      "link": "https://huggingface.co/blog/diffusersjs",
-      "source": "Hugging Face Blog"
-    },
-    {
-      "title": "Hugging Face Releases Tokenizers v1.0.0",
-      "summary": "Tokenizers v1.0.0 delivers a major production milestone featuring optimized speed, cross-platform correctness, and lower memory overhead for text processing pipelines.",
+      "title": "Hugging Face tokenizers v1.0.0",
+      "summary": "A major update delivering faster, more robust, and widely compatible tokenization pipelines across the Hugging Face ecosystem.",
       "link": "https://huggingface.co/blog/tokenizers-v1-release",
       "source": "Hugging Face Blog"
     },
     {
-      "title": "Acumen Framework Released to Optimize Package-Specific Agent Skills",
-      "summary": "Acumen introduces an iterative evaluation and optimization framework for building package-specific agent instructions that significantly boost agentic coding reliability.",
-      "link": "https://arxiv.org/abs/2612.27552",
-      "source": "arXiv cs.AI"
+      "title": "Diffusers.js",
+      "summary": "A new library enabling local, client-side image, video, and music generation directly inside web browsers.",
+      "link": "https://huggingface.co/blog/diffusersjs",
+      "source": "Hugging Face Blog"
+    },
+    {
+      "title": "OpenAI GPT-Live-1.2 API",
+      "summary": "Brings full-duplex video capabilities to the OpenAI API, allowing applications to see shared visual context while listening and responding in real time.",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI News"
     }
   ],
   "companies": [
     {
-      "title": "Google Expands SynthID Detector and Launches Verify AI API",
-      "summary": "Google updated SynthID Detector to validate C2PA Content Credentials and launched the Verify AI API for enterprise digital content verification.",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "title": "Mistral AI Mistral 5 Flash and Nano",
+      "summary": "Mistral AI released open-weight Mixture-of-Experts previews co-pretrained with NVIDIA featuring a 1M-token context window.",
+      "link": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
+      "source": "MarkTechPost"
+    },
+    {
+      "title": "TypeSafe AI Jev 1.16",
+      "summary": "A enterprise-grade decision model backed by 24-month long-term support, HIPAA compliance, and secure US-only endpoints.",
+      "link": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/",
+      "source": "MarkTechPost"
+    },
+    {
+      "title": "Google Playground Global Expansion",
+      "summary": "Expanded browser-based game building tools to over 30 new countries and 40 languages without requiring manual code writing.",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
       "source": "Google AI Blog"
-    },
-    {
-      "title": "OpenAI Demonstrates Vulnerability Analysis with GPT-6 Cyber",
-      "summary": "OpenAI detailed its dynamic weird machine programming methodology used by GPT-6 Cyber to automate deep software vulnerability assessments.",
-      "link": "https://openai.com/index/dynamic-weird-machine-programming",
-      "source": "OpenAI News"
-    },
-    {
-      "title": "Meesho Integrates OpenAI Codex for Autonomous Pull Request Clearance",
-      "summary": "E-commerce platform Meesho implemented a Codex SDK system that autonomously evaluates, tests, and merges low-risk engineering pull requests without manual intervention.",
-      "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "source": "OpenAI News"
     }
   ],
   "learning": [
     {
-      "title": "Top AI Decision Models in 2026 Benchmark & Ranking Guide",
-      "summary": "A comprehensive comparative breakdown evaluating 10 top decision models on inference speed, API cost, open weights, and task accuracy on the Decision Index.",
-      "link": "https://www.marktechpost.com/2026/12/16/best-ai-decision-models/",
-      "source": "MarkTechPost"
+      "title": "SmolSwarm Self-Distillation Guide",
+      "summary": "A technical walkthrough and tutorial on how multi-agent swarms can learn collaborative behaviors through self-distillation techniques.",
+      "link": "https://huggingface.co/blog/smolswarm",
+      "source": "Hugging Face Blog"
     },
     {
-      "title": "Google AI Ultra Plan Developer Integration Guide for Coding Agents",
-      "summary": "An official developer guide outlining how to wire Google AI Ultra plan access into external coding environments like Amp, Vercel fx, OpenCode, and Pi.",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "source": "Google AI Blog"
+      "title": "Training Swarms Part 2: Communication Protocols",
+      "summary": "An in-depth guide exploring when and how to structure communication protocols—such as message boards and artifacts—between AI agents.",
+      "link": "https://huggingface.co/blog/training-swarms-part-2",
+      "source": "Hugging Face Blog"
     },
     {
-      "title": "Google & Farm Bureau No-Cost AI Training & Startup Resources",
-      "summary": "A joint educational initiative providing no-cost AI training, hands-on labs, and technical support programs to rural founders and agricultural technical teams.",
-      "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-      "source": "Google AI Blog"
+      "title": "Arabic ASR Optimization Guide",
+      "summary": "A tutorial on deploying NVIDIA Nemotron 3.5 Transcribe with a focus on prompt language selection for optimal Arabic speech recognition accuracy.",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "Hugging Face Blog"
     }
   ]
 }
