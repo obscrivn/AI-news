@@ -1,46 +1,45 @@
 {
-  "lastUpdated": "2026-12-19T12:00:00.000Z",
+  "lastUpdated": "2026-12-20T18:00:00Z",
   "highlights": [
-    "Liquid AI introduced ParaTTT, delivering a 7.3× speedup for test-time training layers and strong recall performance.",
-    "OpenAI expanded multimodal capabilities with GPT-Live-1.2, introducing full-duplex video to ChatGPT and the API.",
-    "Google DeepMind released EmbeddingGemma for Biomedicine, unifying medical image, text, and single-cell data mapping."
+    "Enterprise AI adoption accelerates towards agentic architectures with the release of specialized frameworks like OpenAI Agents SDK and CopilotKit OpenBot.",
+    "Real-time multimodal models take center stage, featuring ultra-fast speech-to-text, full-duplex video integration, and advanced voice agent capabilities."
   ],
   "agents": [
     {
-      "title": "CopilotKit OpenBot",
-      "summary": "An open-source agent workspace where every bot runs in its own sandboxed computer, allowing teams to self-host and plug in custom LangChain or Mastra agents.",
+      "title": "OpenAI Agents SDK & Framework Ecosystem",
+      "summary": "An analysis of top AI agent frameworks highlights the OpenAI Agents SDK (0.28.0) and LangGraph as industry standards for durable, multi-agent execution loops and sandboxed agent execution.",
+      "link": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
+      "source": "MarkTechPost"
+    },
+    {
+      "title": "CopilotKit OpenBot: Enterprise Open-Source Agent Workspace",
+      "summary": "CopilotKit released OpenBot, an open-source agent workspace where agents get sandboxed computers, enabling teams to self-host white-labeled multi-agent frameworks on Kubernetes.",
       "link": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Perplexity Hydra 1 Flash",
-      "summary": "A 321B open-weight web research model designed to operate either independently or as a coordinated team of agents sharing the same weights.",
-      "link": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/",
+      "title": "Google Research Model Specializer for Agentic LLM Fine-Tuning",
+      "summary": "An experimental agent system that dynamically routes between supervised fine-tuning and prompt optimization, auditing metrics to boost held-out agent performance.",
+      "link": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
       "source": "MarkTechPost"
-    },
-    {
-      "title": "Google Flow Agent Preview",
-      "summary": "An experimental creative agent helping developers and creators turn text briefs into finished multi-shot videos within a unified workspace.",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "source": "Google AI Blog"
     }
   ],
   "models": [
     {
-      "title": "Liquid AI ParaTTT",
-      "summary": "A parallelized test-time training method that achieves 7.3× faster training than TTT-MLP while retaining high recall capabilities for document extraction tasks.",
-      "link": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
-      "source": "MarkTechPost"
+      "title": "OpenAI GPT-Live-1.2 with Full-Duplex Video",
+      "summary": "OpenAI introduces GPT-Live-1.2, bringing full-duplex video capabilities to ChatGPT and APIs to see, listen, and respond in real time.",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI News"
     },
     {
-      "title": "Meta Muse Realtime Voice",
-      "summary": "A low-cost speech-to-speech model priced at $0.02 per minute that enables concurrent background conversation while agents execute primary tasks.",
-      "link": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
+      "title": "Mistral 5 Flash and Nano Open-Weight MoE Models",
+      "summary": "Mistral AI released open-weight Mixture of Experts models featuring 1M-token context lengths and co-pretrained infrastructure with NVIDIA.",
+      "link": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
       "source": "MarkTechPost"
     },
     {
       "title": "Google DeepMind EmbeddingGemma for Biomedicine",
-      "summary": "An open 740M multimodal embedding model mapping clinical text, medical images, and single-cell data into a unified vector space.",
+      "summary": "An open 740M multimodal embedding model mapping medical images, clinical text, and single-cell data into a unified space for superior biomedical search.",
       "link": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
       "source": "MarkTechPost"
     }
@@ -48,60 +47,60 @@
   "tools": [
     {
       "title": "Hugging Face tokenizers v1.0.0",
-      "summary": "A major update delivering faster, more robust, and widely compatible tokenization pipelines across the Hugging Face ecosystem.",
+      "summary": "Major stable release of Hugging Face tokenizers focused on absolute speed, correctness, and cross-platform reliability for modern LLM pipelines.",
       "link": "https://huggingface.co/blog/tokenizers-v1-release",
       "source": "Hugging Face Blog"
     },
     {
-      "title": "Diffusers.js",
-      "summary": "A new library enabling local, client-side image, video, and music generation directly inside web browsers.",
-      "link": "https://huggingface.co/blog/diffusersjs",
-      "source": "Hugging Face Blog"
+      "title": "Inworld AI Realtime STT-1.5",
+      "summary": "A high-performance streaming speech-to-text model achieving 58 ms latency with SAVA turn detection, designed specifically for low-cost voice agents.",
+      "link": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
+      "source": "MarkTechPost"
     },
     {
-      "title": "OpenAI GPT-Live-1.2 API",
-      "summary": "Brings full-duplex video capabilities to the OpenAI API, allowing applications to see shared visual context while listening and responding in real time.",
-      "link": "https://openai.com/index/introducing-gpt-live-1-2",
-      "source": "OpenAI News"
+      "title": "Diffusers.js: Local Browser Generative AI",
+      "summary": "Enables local image, video, and music generation directly within web browsers using Hugging Face pipelines.",
+      "link": "https://huggingface.co/blog/diffusersjs",
+      "source": "Hugging Face Blog"
     }
   ],
   "companies": [
     {
-      "title": "Mistral AI Mistral 5 Flash and Nano",
-      "summary": "Mistral AI released open-weight Mixture-of-Experts previews co-pretrained with NVIDIA featuring a 1M-token context window.",
-      "link": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
+      "title": "Meta Muse Realtime Voice",
+      "summary": "Meta introduced a low-cost speech-to-speech voice model on the Meta Model API designed to run concurrently with background agents at scale.",
+      "link": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
       "source": "MarkTechPost"
     },
     {
-      "title": "TypeSafe AI Jev 1.16",
-      "summary": "A enterprise-grade decision model backed by 24-month long-term support, HIPAA compliance, and secure US-only endpoints.",
-      "link": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/",
+      "title": "Liquid AI ParaTTT Architecture",
+      "summary": "Liquid AI released ParaTTT, parallelizing test-time training layers to achieve 7.3× faster training speeds and superior document extraction recall.",
+      "link": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
       "source": "MarkTechPost"
     },
     {
       "title": "Google Playground Global Expansion",
-      "summary": "Expanded browser-based game building tools to over 30 new countries and 40 languages without requiring manual code writing.",
+      "summary": "Google expands browser-based game building and code-free prototyping to over 30 countries and 40 languages.",
       "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
       "source": "Google AI Blog"
     }
   ],
   "learning": [
     {
-      "title": "SmolSwarm Self-Distillation Guide",
-      "summary": "A technical walkthrough and tutorial on how multi-agent swarms can learn collaborative behaviors through self-distillation techniques.",
-      "link": "https://huggingface.co/blog/smolswarm",
+      "title": "Mixture of Experts (MoE) Architecture Guide",
+      "summary": "A deep-dive technical tutorial explaining how routers, shared experts, and load balancing enable massive parameter-count models to run efficiently on active tokens.",
+      "link": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
+      "source": "MarkTechPost"
+    },
+    {
+      "title": "Mapping the AI Evaluation Ecosystem",
+      "summary": "An educational guide by Hugging Face mapping evaluation methodologies, expertise access, and open ecosystem practices for model validation.",
+      "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
       "source": "Hugging Face Blog"
     },
     {
-      "title": "Training Swarms Part 2: Communication Protocols",
-      "summary": "An in-depth guide exploring when and how to structure communication protocols—such as message boards and artifacts—between AI agents.",
-      "link": "https://huggingface.co/blog/training-swarms-part-2",
-      "source": "Hugging Face Blog"
-    },
-    {
-      "title": "Arabic ASR Optimization Guide",
-      "summary": "A tutorial on deploying NVIDIA Nemotron 3.5 Transcribe with a focus on prompt language selection for optimal Arabic speech recognition accuracy.",
-      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "title": "Building Robust Tabular Foundation Models",
+      "summary": "IBM Research tutorial and guide on building and domain-adapting robust tabular foundation models for enterprise data science workloads.",
+      "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
       "source": "Hugging Face Blog"
     }
   ]
