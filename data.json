@@ -1,108 +1,108 @@
 {
-  "lastUpdated": "2026-12-21T23:59:59Z",
+  "lastUpdated": "2026-12-22T12:00:00Z",
   "highlights": [
-    "Open-weight Mixture of Experts (MoE) models continue to scale rapidly, led by releases like Prime Intellect's INTELLECT-4 (284B) and Mistral 5 Flash/Nano.",
-    "Real-time multimodal voice and speech models are seeing massive acceleration with sub-60ms latencies and ultra-low pricing from Inworld AI and Meta.",
-    "Agentic workflows and secure computer-use architectures (such as NVIDIA's NOCA and Google's Model Specializer) are pushing the boundaries of reliable execution."
+    "Open-weight Mixture-of-Experts and recursive models like INTELLECT-4 and Mistral 5 Flash lead a massive wave of efficient high-parameter releases.",
+    "Real-time multi-modal integration advances rapidly with sub-60ms speech-to-text models and full-duplex video streaming capabilities.",
+    "Agentic workflows move toward automated self-improvement frameworks and rigorous production-grade evaluation suites."
   ],
   "agents": [
     {
       "title": "Prime Intellect INTELLECT-4",
-      "summary": "Prime Intellect released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model that leads across multiple APEX-Agent benchmarks.",
+      "summary": "Prime Intellect launched INTELLECT-4, a 284B open-weight Mixture-of-Experts agent model trained natively as a recursive language model.",
       "link": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
       "source": "MarkTechPost"
     },
     {
-      "title": "NVIDIA-Labs Open Computer Agent (NOCA)",
-      "summary": "NVIDIA introduced NOCA, an open-source research framework separating proposal from authority for secure, scalable computer use that achieves top-tier scores on OSWorld 1.0 and 2.1.",
-      "link": "https://arxiv.org/abs/2612.29645",
-      "source": "arXiv cs.AI"
-    },
-    {
       "title": "Google Research Model Specializer",
-      "summary": "Google Research unveiled Model Specializer, an experimental agent system for LLM fine-tuning that optimizes between SFT and prompts, improving held-out performance in 76% of runs.",
+      "summary": "Google Research unveiled an experimental agentic system that routes between SFT and prompt optimization to automate LLM fine-tuning.",
       "link": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
       "source": "MarkTechPost"
+    },
+    {
+      "title": "RIPPLE Self-Improvement Framework",
+      "summary": "Researchers proposed Ripple, enabling language agents to autonomously propose, learn, and judge without supervision to expand capabilities.",
+      "link": "https://arxiv.org/abs/2612.31742",
+      "source": "arXiv cs.AI"
     }
   ],
   "models": [
     {
-      "title": "Mistral 5 Flash and Nano Open-Weight MoE Models",
-      "summary": "Mistral AI released Mistral 5 Flash (422B total, 24B active) and Nano (95B total, 6.7B active) open-weight MoE previews featuring a 1M-token context window co-pretrained with NVIDIA.",
+      "title": "Mistral 5 Flash and Nano",
+      "summary": "Mistral AI released open-weight MoE previews with 1M-token context windows, co-pretrained with NVIDIA for maximum throughput.",
       "link": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
       "source": "MarkTechPost"
     },
     {
       "title": "Inworld AI Realtime STT-1.5",
-      "summary": "Inworld AI launched Realtime STT-1.5, delivering 58 ms streaming speech-to-text with SAVA turn detection for voice agents at a flat rate of $0.10 per audio hour.",
+      "summary": "Inworld AI released a streaming speech-to-text model achieving 58ms latency with SAVA turn detection for high-performance voice agents.",
       "link": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Meta Muse Realtime Voice",
-      "summary": "Meta released Muse Realtime Voice, a speech-to-speech model on the Meta Model API designed to run concurrently with agents at $0.02 per minute.",
-      "link": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
+      "title": "EmbeddingGemma for Biomedicine",
+      "summary": "Google DeepMind released a 740M-parameter multimodal open model mapping medical images, clinical text, and single-cell data.",
+      "link": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
       "source": "MarkTechPost"
     }
   ],
   "tools": [
     {
-      "title": "Tokenizers v1.0.0",
-      "summary": "Hugging Face released tokenizers v1.0.0, bringing faster and correct universal tokenization performance across ecosystems.",
+      "title": "OpenAI Agents SDK & Framework Roundup",
+      "summary": "The OpenAI Agents SDK v0.28.0 adds lean multi-agent loops with sandbox execution support for Python and TypeScript developers.",
+      "link": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
+      "source": "MarkTechPost"
+    },
+    {
+      "title": "Hugging Face tokenizers v1.0.0",
+      "summary": "Hugging Face released tokenizers v1.0.0, providing massive performance upgrades and correctness improvements across all integrations.",
       "link": "https://huggingface.co/blog/tokenizers-v1-release",
       "source": "Hugging Face Blog"
     },
     {
-      "title": "OpenAI GPT-6.2 Cyber",
-      "summary": "OpenAI introduced GPT-6.2 Cyber and cyber-critical models in Daybreak for advanced vulnerability research and binary reverse engineering.",
-      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "source": "OpenAI News"
-    },
-    {
-      "title": "Molmo 3 vLLM Integration",
-      "summary": "AllenAI and Hugging Face added segmentation and text-free pointing capabilities to vLLM specifically tailored for Molmo 3.",
-      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "title": "Diffusers.js",
+      "summary": "Diffusers.js enables local image, video, and music generation entirely inside browser environments using WebGL/WebGPU runtimes.",
+      "link": "https://huggingface.co/blog/diffusersjs",
       "source": "Hugging Face Blog"
     }
   ],
   "companies": [
     {
-      "title": "OpenAI Voyager Program",
-      "summary": "OpenAI launched Voyager to provide companies and researchers direct access to major algorithmic breakthroughs aimed at solving longstanding technical obstacles.",
-      "link": "https://openai.com/index/voyager",
+      "title": "OpenAI GPT-6.3 Astra & Financial Services",
+      "summary": "OpenAI updated ChatGPT for Financial Services with GPT-6.3 Astra, adding advanced reasoning, search, and automated company screening.",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
       "source": "OpenAI News"
     },
     {
-      "title": "Google Finance iOS App with AI Insights",
-      "summary": "Google expanded its product ecosystem by launching the new Google Finance app on iOS, embedding real-time market portfolio tracking and instant AI insights.",
-      "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "source": "Google AI Blog"
+      "title": "Meta Muse Realtime Voice",
+      "summary": "Meta introduced Muse Realtime Voice, a speech-to-speech conversational API model priced at $0.02 per minute for concurrent agentic loops.",
+      "link": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
+      "source": "MarkTechPost"
     },
     {
-      "title": "Google DeepMind EmbeddingGemma for Biomedicine",
-      "summary": "Google DeepMind open-sourced EmbeddingGemma for Biomedicine, a 740M multimodal embedding model mapping medical imagery, text, and single-cell data into a unified space.",
-      "link": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
-      "source": "MarkTechPost"
+      "title": "Google Flow Agent Preview",
+      "summary": "Google's AI Ultra program opened experimental preview for Google Flow, streamlining multi-shot video generation directly from text briefs.",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "Google AI Blog"
     }
   ],
   "learning": [
     {
-      "title": "70 of Google's Most Helpful AI Tips and Prompts of 2026",
-      "summary": "Google published a comprehensive guide showcasing 70 top AI tips and prompt strategies for Gemini, Notebook, Search, and Google Photos to boost daily productivity.",
+      "title": "Google AI Tips and Prompts of 2026",
+      "summary": "A comprehensive guide highlighting 70 of Google's best prompting techniques and workflow patterns for Gemini, Search, and Notebooks.",
       "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
       "source": "Google AI Blog"
     },
     {
-      "title": "Best AI Agent Frameworks in 2026 Guide",
-      "summary": "A deep-dive technical review comparing production-ready agent frameworks including LangGraph, OpenAI Agents SDK, Pydantic AI, and Mastra for durable execution.",
-      "link": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
+      "title": "Mixture of Experts Explained Guide",
+      "summary": "An in-depth developer guide explaining how routers, shared experts, and load balancing operate in state-of-the-art MoE architecture.",
+      "link": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Mixture of Experts (MoE) Architecture Tutorial",
-      "summary": "An exhaustive educational guide explaining MoE routing, shared experts, and load balancing mechanics to help developers understand how ultra-large models optimize active compute.",
-      "link": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
-      "source": "MarkTechPost"
+      "title": "Mapping the AI Evaluation Ecosystem",
+      "summary": "An architectural breakdown exploring open-access benchmarking patterns, evaluation metrics, and expertise levels for frontier models.",
+      "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "Hugging Face Blog"
     }
   ]
 }
