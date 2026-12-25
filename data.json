@@ -1,108 +1,107 @@
 {
-  "lastUpdated": "2026-12-24T18:00:00Z",
+  "lastUpdated": "2026-12-25T12:00:00Z",
   "highlights": [
-    "Multi-agent orchestration is outperforming single frontier agents, with Microsoft's Agensh 1.5 demonstrating higher coding benchmark scores at a significantly lower cost.",
-    "Frontier providers are shifting heavily into domain-specialized LLMs, highlighted by OpenAI's GPT-6.2 Cyber for binary security and Meta's low-latency Muse Realtime Voice.",
-    "Client-side AI capabilities are expanding rapidly, enabled by tooling like Hugging Face's Diffusers.js for browser-native multimodal generation."
+    "Multi-agent system harnesses and lightweight open-weight models are demonstrating massive efficiency gains and cost reductions across agentic coding workflows.",
+    "Major releases from OpenAI (GPT-6.2 Cyber) and Google (Gemini Titanium) highlight an accelerated push toward advanced automated vulnerability detection and frontier cybersecurity models."
   ],
   "agents": [
     {
-      "title": "Microsoft Releases Agensh 1.5 Multi-Agent Harness",
-      "summary": "Microsoft open-sourced Agensh 1.5, a leaderless multi-agent harness where 16 Claude subagents reached 75.7% accuracy on ProgramBench, outperforming single-agent setups at lower total cost.",
+      "title": "Microsoft Releases Agensh 1.5: Multi-Agent Harness",
+      "summary": "Microsoft Research released Agensh 1.5, an open-source multi-agent harness enabling multiple Claude agents to collaborate effectively and outperform single agents on hard coding tasks at lower cost.",
       "link": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Prime Intellect Releases INTELLECT-4 Open-Weight Agent Model",
-      "summary": "Prime Intellect released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model that currently leads open models on APEX-Agents 1.1.",
-      "link": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
+      "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+      "summary": "An experimental agent system that routes between SFT and prompt optimization, successfully auditing metrics and improving held-out performance across complex simulation runs.",
+      "link": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Production Engineering Benchmark (PEB) Benchmarks Agents on Live Systems",
-      "summary": "A new benchmark evaluates AI agents on 41 real-world engineering tasks in running systems, scoring performance across release pipelines, dynamic state verification, and infrastructure harm metrics.",
-      "link": "https://arxiv.org/abs/2612.37838",
+      "title": "GeoTENET: Plan-Execute-Review Framework for Geospatial Agents",
+      "summary": "Introduces a plan-execute-review architecture that decouples workflow-level replanning from action-level execution errors, significantly raising answer accuracy on geospatial benchmarks.",
+      "link": "https://arxiv.org/abs/2612.39907",
       "source": "arXiv cs.AI"
     }
   ],
   "models": [
     {
-      "title": "Google Releases Gemini Helium with 1M Context",
-      "summary": "Google DeepMind announced Gemini Helium, a fast 1M-context model optimized for software engineering and subagents while maintaining aggressive $1.50/$7.50 per million token pricing.",
+      "title": "Google Releases Gemini Helium: 1M Context Model",
+      "summary": "Google DeepMind released Gemini Helium, a fast 1M-context model optimized for coding and subagents, retaining aggressive pricing while delivering strong benchmark performance.",
       "link": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
       "source": "MarkTechPost"
     },
     {
-      "title": "OpenAI Unveils GPT-6.2 Cyber Security Model",
-      "summary": "OpenAI launched GPT-6.2 Cyber, a domain-tuned cybersecurity model scoring 82.7% on ExploitBench Plus for reverse engineering binaries, discovering vulnerabilities, and auto-patching.",
+      "title": "OpenAI Releases GPT-6.2 Cyber",
+      "summary": "A specialized cybersecurity model capable of finding exploits, patching binaries, and autonomously testing its own fixes with high accuracy on ExploitBench Plus.",
       "link": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Meta Releases Muse Realtime Voice Speech-to-Speech Model",
-      "summary": "Meta released Muse Realtime Voice via API, enabling low-latency speech-to-speech agent interactions at $0.02 per minute while background execution agents handle task logic.",
-      "link": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
+      "title": "Prime Intellect Releases INTELLECT-4",
+      "summary": "A 284B open-weight Mixture of Experts model trained natively as a recursive language model, leading multiple open models on agentic benchmarks.",
+      "link": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
       "source": "MarkTechPost"
     }
   ],
   "tools": [
     {
-      "title": "Hugging Face Releases Diffusers.js for In-Browser Generation",
-      "summary": "Diffusers.js enables developers to deploy local image, audio, and video generation models directly inside client-side web applications without server infrastructure.",
-      "link": "https://huggingface.co/blog/diffusersjs",
-      "source": "Hugging Face Blog"
+      "title": "Inworld AI Releases Realtime STT-1.5",
+      "summary": "A streaming speech-to-text model built for voice agents that cuts conversational English errors by 34%, introduces SAVA turn detection, and scales cost-efficiently.",
+      "link": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
+      "source": "MarkTechPost"
     },
     {
-      "title": "Hugging Face Releases Tokenizers v1.0.0",
-      "summary": "Hugging Face released tokenizers v1.0.0, providing significant performance optimizations, correctness guarantees, and cross-platform alignment for high-throughput model pipelines.",
+      "title": "Hugging Face Tokenizers v1.0.0 Release",
+      "summary": "Tokenizers v1.0.0 brings faster, highly correct, and universally deployable text processing infrastructure to the ML developer ecosystem.",
       "link": "https://huggingface.co/blog/tokenizers-v1-release",
       "source": "Hugging Face Blog"
     },
     {
-      "title": "Google Updates SynthID Detector and Launches Verify AI API",
-      "summary": "Google updated SynthID Detector to support C2PA Content Credentials standards and introduced the Verify AI API to help platforms validate generated media programmatically.",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "source": "Google AI Blog"
+      "title": "BV-SALA Savings Layer SDK",
+      "summary": "An open-core SDK and gateway integrating established optimization mechanisms with rigorous usage accounting to accurately verify LLM cost savings.",
+      "link": "https://arxiv.org/abs/2612.39856",
+      "source": "arXiv cs.AI"
     }
   ],
   "companies": [
     {
-      "title": "OpenAI Launches OpenAI Voyager Program",
-      "summary": "OpenAI introduced Voyager, an initiative giving select enterprises and research institutions access to early frontier model capabilities to solve complex technical problems.",
-      "link": "https://openai.com/index/voyager",
+      "title": "OpenAI Introduces GPT-Live-1.2 with Full-Duplex Video",
+      "summary": "Brings real-time full-duplex video capabilities to ChatGPT and the API, allowing models to see visual feeds while listening and responding simultaneously.",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
       "source": "OpenAI News"
     },
     {
-      "title": "OpenAI Expands Physical Operations with Toronto Office",
-      "summary": "OpenAI announced a new office location in Toronto to support local talent acquisition and collaborate with regional enterprises on financial and operational AI deployments.",
-      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "source": "OpenAI News"
+      "title": "Google Expands Playground to Global Markets",
+      "summary": "Google expands Playground to 30+ new countries and 40+ languages, enabling users to build and share interactive browser applications without code.",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "source": "Google AI Blog"
     },
     {
-      "title": "OpenAI Launches ChatGPT for Financial Services Powered by GPT-6.3 Astra",
-      "summary": "OpenAI released a specialized enterprise financial vertical featuring tailored market search, automated company screening tools, and deeper numerical reasoning capabilities.",
-      "link": "https://openai.com/index/chatgpt-financial-services-updates",
-      "source": "OpenAI News"
+      "title": "Meta Releases Muse Realtime Voice",
+      "summary": "A speech-to-speech model available on the Meta Model API designed for conversational agents, supporting parallel background processing at low cost.",
+      "link": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
+      "source": "MarkTechPost"
     }
   ],
   "learning": [
     {
-      "title": "Guide to the Best AI Agent Frameworks in 2026",
-      "summary": "An evaluation guide analyzing production agent frameworks including LangGraph, OpenAI Agents SDK, Pydantic AI, and Mastra for system persistence, type safety, and graph execution.",
-      "link": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
-      "source": "MarkTechPost"
+      "title": "Google AI: 70 Helpful Tips and Prompts of 2026",
+      "summary": "A comprehensive compilation of practical Google AI prompt strategies across Gemini, Search, Notebook, and creative tools for upskilling builders.",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "source": "Google AI Blog"
     },
     {
-      "title": "Architectural Breakdown: Mixture of Experts (MoE) Explained",
-      "summary": "A technical tutorial explaining sparse Mixture of Experts routing, load balancing, active parameter activation vs. total memory footprint in modern trillion-parameter models.",
+      "title": "Mixture of Experts Explained: MoE Architecture Guide",
+      "summary": "An in-depth technical guide breaking down how routers, shared experts, and load balancing optimize parameter usage in massive foundation models.",
       "link": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Google AI's 70 Most Helpful Prompts and Workflows of 2026",
-      "summary": "Google published a reference guide detailing 70 optimized prompt templates, agentic patterns, and workflow strategies across Gemini, Gemini Notebook, and developer tooling.",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "source": "Google AI Blog"
+      "title": "Design and Analysis of Nano Medical Foundation Models",
+      "summary": "A reproducible workflow and guide for designing sub-100M parameter language models from scratch for medical question answering and edge deployment.",
+      "link": "https://arxiv.org/abs/2612.39824",
+      "source": "arXiv cs.AI"
     }
   ]
 }
