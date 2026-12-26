@@ -1,107 +1,108 @@
 {
-  "lastUpdated": "2026-12-25T12:00:00Z",
+  "lastUpdated": "2026-12-27T00:00:00Z",
   "highlights": [
-    "Multi-agent system harnesses and lightweight open-weight models are demonstrating massive efficiency gains and cost reductions across agentic coding workflows.",
-    "Major releases from OpenAI (GPT-6.2 Cyber) and Google (Gemini Titanium) highlight an accelerated push toward advanced automated vulnerability detection and frontier cybersecurity models."
+    "Multi-agent frameworks and advanced harnesses are dominating developer tooling, with Microsoft and open-source ecosystems lowering costs while boosting agentic accuracy.",
+    "Frontier model releases like Gemini Helium, GPT-6.2 Cyber, and INTELLECT-4 push the boundaries of long context windows, open-weight MoE capabilities, and security-focused specialization.",
+    "Edge and real-time AI developments continue to accelerate, featuring sub-60ms speech-to-text models and browser-native generation libraries like Diffusers.js."
   ],
   "agents": [
     {
-      "title": "Microsoft Releases Agensh 1.5: Multi-Agent Harness",
-      "summary": "Microsoft Research released Agensh 1.5, an open-source multi-agent harness enabling multiple Claude agents to collaborate effectively and outperform single agents on hard coding tasks at lower cost.",
+      "title": "Microsoft Agensh 1.5",
+      "summary": "An open-source multi-agent coding harness with no lead agent that scales 16 Claude agents to outperform single agents on hard coding tasks at a lower cost.",
       "link": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
-      "summary": "An experimental agent system that routes between SFT and prompt optimization, successfully auditing metrics and improving held-out performance across complex simulation runs.",
-      "link": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
-      "source": "MarkTechPost"
+      "title": "SmolSwarm Self-Distillation",
+      "summary": "A new technique exploring how multi-agent swarms learn to collaborate efficiently through self-distillation mechanisms.",
+      "link": "https://huggingface.co/blog/smolswarm",
+      "source": "Hugging Face Blog"
     },
     {
-      "title": "GeoTENET: Plan-Execute-Review Framework for Geospatial Agents",
-      "summary": "Introduces a plan-execute-review architecture that decouples workflow-level replanning from action-level execution errors, significantly raising answer accuracy on geospatial benchmarks.",
-      "link": "https://arxiv.org/abs/2612.39907",
-      "source": "arXiv cs.AI"
+      "title": "Google Model Specializer",
+      "summary": "An experimental agentic fine-tuning system that routes between SFT and prompt optimization to systematically improve held-out model performance.",
+      "link": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
+      "source": "MarkTechPost"
     }
   ],
   "models": [
     {
-      "title": "Google Releases Gemini Helium: 1M Context Model",
-      "summary": "Google DeepMind released Gemini Helium, a fast 1M-context model optimized for coding and subagents, retaining aggressive pricing while delivering strong benchmark performance.",
+      "title": "Google Gemini Helium",
+      "summary": "A fast 1-million-context model optimized for coding and subagents, priced competitively at $1.50/$7.50 per million tokens.",
       "link": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
       "source": "MarkTechPost"
     },
     {
-      "title": "OpenAI Releases GPT-6.2 Cyber",
-      "summary": "A specialized cybersecurity model capable of finding exploits, patching binaries, and autonomously testing its own fixes with high accuracy on ExploitBench Plus.",
+      "title": "OpenAI GPT-6.2 Cyber",
+      "summary": "A specialized cybersecurity model built for vulnerability research and binary reverse engineering, scoring 82.7% on ExploitBench Plus.",
       "link": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Prime Intellect Releases INTELLECT-4",
-      "summary": "A 284B open-weight Mixture of Experts model trained natively as a recursive language model, leading multiple open models on agentic benchmarks.",
+      "title": "Prime Intellect INTELLECT-4",
+      "summary": "A 284B open-weight Mixture of Experts model trained natively as a recursive language model for advanced agentic workflows.",
       "link": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
       "source": "MarkTechPost"
     }
   ],
   "tools": [
     {
-      "title": "Inworld AI Releases Realtime STT-1.5",
-      "summary": "A streaming speech-to-text model built for voice agents that cuts conversational English errors by 34%, introduces SAVA turn detection, and scales cost-efficiently.",
+      "title": "Inworld Realtime STT-1.5",
+      "summary": "A streaming speech-to-text model delivering 58 ms latency with SAVA turn detection for voice agents at $0.10 per audio hour.",
       "link": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Hugging Face Tokenizers v1.0.0 Release",
-      "summary": "Tokenizers v1.0.0 brings faster, highly correct, and universally deployable text processing infrastructure to the ML developer ecosystem.",
-      "link": "https://huggingface.co/blog/tokenizers-v1-release",
+      "title": "Diffusers.js",
+      "summary": "A new library enabling local image, video, and music generation directly within web browsers.",
+      "link": "https://huggingface.co/blog/diffusersjs",
       "source": "Hugging Face Blog"
     },
     {
-      "title": "BV-SALA Savings Layer SDK",
-      "summary": "An open-core SDK and gateway integrating established optimization mechanisms with rigorous usage accounting to accurately verify LLM cost savings.",
-      "link": "https://arxiv.org/abs/2612.39856",
-      "source": "arXiv cs.AI"
+      "title": "Hugging Face Tokenizers v1.0.0",
+      "summary": "A major release focusing on faster, correct, and universal tokenization across the entire ML ecosystem.",
+      "link": "https://huggingface.co/blog/tokenizers-v1-release",
+      "source": "Hugging Face Blog"
     }
   ],
   "companies": [
     {
-      "title": "OpenAI Introduces GPT-Live-1.2 with Full-Duplex Video",
-      "summary": "Brings real-time full-duplex video capabilities to ChatGPT and the API, allowing models to see visual feeds while listening and responding simultaneously.",
-      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "title": "OpenAI Expands to Canada",
+      "summary": "OpenAI is opening a new office in Toronto to tap local talent and support Canadian enterprises deploying AI solutions.",
+      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
       "source": "OpenAI News"
     },
     {
-      "title": "Google Expands Playground to Global Markets",
-      "summary": "Google expands Playground to 30+ new countries and 40+ languages, enabling users to build and share interactive browser applications without code.",
+      "title": "Google Playground Global Expansion",
+      "summary": "Google is rolling out Playground to over 30 new countries and 40 languages, enabling code-free browser game creation.",
       "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
       "source": "Google AI Blog"
     },
     {
-      "title": "Meta Releases Muse Realtime Voice",
-      "summary": "A speech-to-speech model available on the Meta Model API designed for conversational agents, supporting parallel background processing at low cost.",
-      "link": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
-      "source": "MarkTechPost"
+      "title": "Google and American Farm Bureau Federation Partnership",
+      "summary": "A strategic initiative providing no-cost training, startup backing, and technological support to rural agricultural communities.",
+      "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "source": "Google AI Blog"
     }
   ],
   "learning": [
     {
-      "title": "Google AI: 70 Helpful Tips and Prompts of 2026",
-      "summary": "A comprehensive compilation of practical Google AI prompt strategies across Gemini, Search, Notebook, and creative tools for upskilling builders.",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "source": "Google AI Blog"
+      "title": "Top 20 AI Technologies of 2026 Field Guide",
+      "summary": "A comprehensive review of the defining AI technologies of 2026, covering everything from decision models to RL environments.",
+      "link": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
+      "source": "MarkTechPost"
     },
     {
-      "title": "Mixture of Experts Explained: MoE Architecture Guide",
-      "summary": "An in-depth technical guide breaking down how routers, shared experts, and load balancing optimize parameter usage in massive foundation models.",
+      "title": "Mixture of Experts Architecture Guide",
+      "summary": "An educational deep-dive into MoE router designs, shared experts, and memory scaling considerations for massive models.",
       "link": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Design and Analysis of Nano Medical Foundation Models",
-      "summary": "A reproducible workflow and guide for designing sub-100M parameter language models from scratch for medical question answering and edge deployment.",
-      "link": "https://arxiv.org/abs/2612.39824",
-      "source": "arXiv cs.AI"
+      "title": "Google's 70 Helpful AI Tips and Prompts of 2026",
+      "summary": "A curated collection of practical prompts and tips for maximizing productivity across Gemini, Search, and creative tools.",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "source": "Google AI Blog"
     }
   ]
 }
