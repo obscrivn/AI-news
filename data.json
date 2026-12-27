@@ -1,108 +1,108 @@
 {
-  "lastUpdated": "2026-12-27T00:00:00Z",
+  "lastUpdated": "2026-12-28T00:00:00Z",
   "highlights": [
-    "Multi-agent frameworks and advanced harnesses are dominating developer tooling, with Microsoft and open-source ecosystems lowering costs while boosting agentic accuracy.",
-    "Frontier model releases like Gemini Helium, GPT-6.2 Cyber, and INTELLECT-4 push the boundaries of long context windows, open-weight MoE capabilities, and security-focused specialization.",
-    "Edge and real-time AI developments continue to accelerate, featuring sub-60ms speech-to-text models and browser-native generation libraries like Diffusers.js."
+    "Multi-agent frameworks and harnesses are scaling rapidly, with Microsoft releasing Agensh 1.5 showing cost-efficient superiority over single agents.",
+    "Major frontier model drops focus heavily on specialized vertical domains, including cybersecurity, biomedicine, and financial services.",
+    "Edge and browser-based AI tooling accelerates dramatically with lightweight model drafters, tokenizers v1.0, and local generation runtimes."
   ],
   "agents": [
     {
-      "title": "Microsoft Agensh 1.5",
-      "summary": "An open-source multi-agent coding harness with no lead agent that scales 16 Claude agents to outperform single agents on hard coding tasks at a lower cost.",
+      "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
+      "summary": "Microsoft Research released an open-source multi-agent harness showing that 16 Claude agents outperform a single agent on hard coding benchmarks at a lower total cost.",
       "link": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
       "source": "MarkTechPost"
     },
     {
-      "title": "SmolSwarm Self-Distillation",
-      "summary": "A new technique exploring how multi-agent swarms learn to collaborate efficiently through self-distillation mechanisms.",
-      "link": "https://huggingface.co/blog/smolswarm",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "summary": "NVIDIA and Hugging Face demonstrate end-to-end agentic control for robotics running locally on edge hardware via Isaac Sim and Jetson Orin Nano.",
+      "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
       "source": "Hugging Face Blog"
     },
     {
-      "title": "Google Model Specializer",
-      "summary": "An experimental agentic fine-tuning system that routes between SFT and prompt optimization to systematically improve held-out model performance.",
+      "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+      "summary": "Google Research introduces an experimental agentic system that routes between SFT and prompt optimization to automate robust LLM fine-tuning.",
       "link": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
       "source": "MarkTechPost"
     }
   ],
   "models": [
     {
-      "title": "Google Gemini Helium",
-      "summary": "A fast 1-million-context model optimized for coding and subagents, priced competitively at $1.50/$7.50 per million tokens.",
+      "title": "OpenAI Releases GPT-6.2 Cyber",
+      "summary": "OpenAI introduces a specialized security model designed for vulnerability research, binary reverse engineering, and exploit patching, available via Daybreak Red.",
+      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI News"
+    },
+    {
+      "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
+      "summary": "Google DeepMind launches Gemini Helium, a fast 1M-context model optimized for coding tasks and subagent orchestration at aggressive pricing tiers.",
       "link": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
       "source": "MarkTechPost"
     },
     {
-      "title": "OpenAI GPT-6.2 Cyber",
-      "summary": "A specialized cybersecurity model built for vulnerability research and binary reverse engineering, scoring 82.7% on ExploitBench Plus.",
-      "link": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/",
-      "source": "MarkTechPost"
-    },
-    {
-      "title": "Prime Intellect INTELLECT-4",
-      "summary": "A 284B open-weight Mixture of Experts model trained natively as a recursive language model for advanced agentic workflows.",
+      "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
+      "summary": "Prime Intellect drops INTELLECT-4, a 284B open-weight Mixture-of-Experts model trained natively as a recursive language model for advanced agentic workflows.",
       "link": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
       "source": "MarkTechPost"
     }
   ],
   "tools": [
     {
-      "title": "Inworld Realtime STT-1.5",
-      "summary": "A streaming speech-to-text model delivering 58 ms latency with SAVA turn detection for voice agents at $0.10 per audio hour.",
-      "link": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
-      "source": "MarkTechPost"
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "summary": "Hugging Face releases tokenizers v1.0.0, bringing massive speedups and production-grade correctness to core text processing pipelines.",
+      "link": "https://huggingface.co/blog/tokenizers-v1-release",
+      "source": "Hugging Face Blog"
     },
     {
-      "title": "Diffusers.js",
-      "summary": "A new library enabling local image, video, and music generation directly within web browsers.",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "summary": "Hugging Face launches Diffusers.js, enabling developers to run state-of-the-art local generative media pipelines directly inside web browsers.",
       "link": "https://huggingface.co/blog/diffusersjs",
       "source": "Hugging Face Blog"
     },
     {
-      "title": "Hugging Face Tokenizers v1.0.0",
-      "summary": "A major release focusing on faster, correct, and universal tokenization across the entire ML ecosystem.",
-      "link": "https://huggingface.co/blog/tokenizers-v1-release",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "summary": "Liquid AI introduces DFlash2 drafters on Hugging Face, accelerating LFM3 execution up to 4.5x on resource-constrained edge devices and consumer hardware.",
+      "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "source": "Hugging Face Blog"
     }
   ],
   "companies": [
     {
-      "title": "OpenAI Expands to Canada",
-      "summary": "OpenAI is opening a new office in Toronto to tap local talent and support Canadian enterprises deploying AI solutions.",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary": "OpenAI upgrades its financial enterprise tier with stronger market reasoning, deep search, and automated company screening capabilities.",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI News"
+    },
+    {
+      "title": "Opening an OpenAI Office in Canada",
+      "summary": "OpenAI expands its global footprint by opening a new hub in Toronto to tap local engineering talent and collaborate with Canadian enterprises.",
       "link": "https://openai.com/index/opening-an-openai-office-in-canada",
       "source": "OpenAI News"
     },
     {
-      "title": "Google Playground Global Expansion",
-      "summary": "Google is rolling out Playground to over 30 new countries and 40 languages, enabling code-free browser game creation.",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "source": "Google AI Blog"
-    },
-    {
-      "title": "Google and American Farm Bureau Federation Partnership",
-      "summary": "A strategic initiative providing no-cost training, startup backing, and technological support to rural agricultural communities.",
-      "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "Google announces Gemini Titanium, a next-generation frontier cybersecurity model engineered specifically for advanced automated cyber defense.",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "source": "Google AI Blog"
     }
   ],
   "learning": [
     {
-      "title": "Top 20 AI Technologies of 2026 Field Guide",
-      "summary": "A comprehensive review of the defining AI technologies of 2026, covering everything from decision models to RL environments.",
-      "link": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
-      "source": "MarkTechPost"
-    },
-    {
-      "title": "Mixture of Experts Architecture Guide",
-      "summary": "An educational deep-dive into MoE router designs, shared experts, and memory scaling considerations for massive models.",
-      "link": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
-      "source": "MarkTechPost"
-    },
-    {
-      "title": "Google's 70 Helpful AI Tips and Prompts of 2026",
-      "summary": "A curated collection of practical prompts and tips for maximizing productivity across Gemini, Search, and creative tools.",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "summary": "Google compiles a comprehensive master guide of 70 top-performing AI tips and prompts for Gemini, Workspace tools, and search workflows.",
       "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
       "source": "Google AI Blog"
+    },
+    {
+      "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
+      "summary": "An in-depth technical comparison and architectural breakdown of leading agent frameworks to help builders select the right stack for durable execution.",
+      "link": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
+      "source": "MarkTechPost"
+    },
+    {
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "summary": "A foundational research guide exploring current benchmarks, evaluation methodologies, and openness criteria across the modern open-source AI landscape.",
+      "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "Hugging Face Blog"
     }
   ]
 }
