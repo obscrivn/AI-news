@@ -1,105 +1,106 @@
 {
-  "lastUpdated": "2026-12-28T23:59:59Z",
+  "lastUpdated": "2026-12-29T12:00:00Z",
   "highlights": [
-    "Multi-agent frameworks and collaborative agent swarms are scaling efficiency, with Microsoft's Agensh 1.5 showing that multiple smaller agents outperform single monolithic models at lower costs.",
-    "Frontier model releases like Google's Gemini Helium and OpenAI's GPT-6.3 Astra push context windows and reasoning capabilities deeper into enterprise and developer workflows."
+    "Multi-agent frameworks like Microsoft Agensh 1.5 demonstrate that coordinated swarms of smaller coding models outperform monolithic systems at lower costs.",
+    "Major model releases focus on specialized domains, including Google's EmbeddingGemma for biomedicine and OpenAI's GPT-6.2 Cyber for binary reverse engineering.",
+    "Efficient on-device and local architectures continue to advance, highlighted by techniques like ReBound for Mamba prefill pruning and Hugging Face's tokenizers v1.0.0."
   ],
   "agents": [
     {
-      "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
-      "summary": "Microsoft Research released Agensh 1.5, a multi-agent harness demonstrating that 16 Claude agents outperform a single agent on complex ProgramBench tasks at a lower overall cost.",
+      "title": "Microsoft Releases Agensh 1.5",
+      "summary": "Microsoft Research launched Agensh 1.5, an open-source multi-agent harness demonstrating that 16 Claude coding agents beat a single agent on hard programming tasks at a lower cost.",
       "link": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
       "source": "MarkTechPost"
     },
     {
-      "title": "SmolSwarm: Learning to Collaborate Through Self-Distillation",
-      "summary": "A new research release exploring how small models learn to coordinate and solve tasks collaboratively through self-distillation swarms.",
-      "link": "https://huggingface.co/blog/smolswarm",
-      "source": "Hugging Face Blog"
+      "title": "S2SHazardAgent for Climate Resilience",
+      "summary": "Researchers introduced S2SHazardAgent, an autonomous self-improving agent that unifies stage-gated orchestration and data-driven evidence discovery to enhance subseasonal-to-seasonal disaster preparedness.",
+      "link": "https://arxiv.org/abs/2612.41673",
+      "source": "arXiv cs.AI"
     },
     {
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "summary": "Demonstrates full agentic control of hardware micro-robots using edge devices like the Jetson Orin Nano integrated with simulation environments.",
+      "title": "Agentic Control in Simulation and Robotics",
+      "summary": "Nvidia and Hugging Face detailed agentic control workflows moving from prompt to action for physical systems like Jetson Orin Nano and Isaac Sim.",
       "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
       "source": "Hugging Face Blog"
     }
   ],
   "models": [
     {
-      "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
-      "summary": "Google DeepMind's Gemini Helium delivers a blazing-fast 1-million-token context window tailored for heavy coding and subagent workloads at aggressive pricing.",
-      "link": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
-      "source": "MarkTechPost"
-    },
-    {
-      "title": "Meet Superintelligence 1: A 72.9M Reasoning Model",
-      "summary": "CyberTofue released a compact 72.9M-parameter reasoning model pretrained on 20B tokens, achieving impressive scores on GSM8K and SciQ benchmarks.",
+      "title": "Superintelligence 1: A 72.9M Reasoning Model",
+      "summary": "CyberTofue released Superintelligence 1, a compact 72.9M-parameter reasoning model pre-trained on 20B tokens designed for high-efficiency edge performance.",
       "link": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Introducing GPT-Live-1.2 with Full-Duplex Video",
-      "summary": "OpenAI introduced GPT-Live-1.2, bringing real-time full-duplex video capabilities to ChatGPT and the API so models can see, listen, and talk concurrently.",
-      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "title": "EmbeddingGemma for Biomedicine",
+      "summary": "Google introduced EmbeddingGemma for Biomedicine, enabling developers to build private, multimodal search and classification across text, images, and single-cell data.",
+      "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "Google AI Blog"
+    },
+    {
+      "title": "GPT-6.2 Cyber and Cyber-Critical Models",
+      "summary": "OpenAI announced GPT-6.2 Cyber, a specialized frontier model engineered for vulnerability research, binary reverse engineering, and automated defense workflows.",
+      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "source": "OpenAI News"
     }
   ],
   "tools": [
     {
-      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "summary": "Hugging Face released tokenizers v1.0.0, delivering a faster, highly robust, and cross-platform tokenization library for high-throughput training and inference pipelines.",
+      "title": "Tokenizers v1.0.0 Release",
+      "summary": "Hugging Face rolled out tokenizers v1.0.0, delivering major speed and correctness upgrades for high-throughput text processing pipelines everywhere.",
       "link": "https://huggingface.co/blog/tokenizers-v1-release",
       "source": "Hugging Face Blog"
     },
     {
-      "title": "Introducing Diffusers.js: Local Image, Video and Music Generation in Your Browser",
-      "summary": "Enables developers to run local diffusion-based image, video, and audio generation directly inside web browsers using JavaScript.",
+      "title": "Diffusers.js for Browser Generation",
+      "summary": "Hugging Face launched Diffusers.js, enabling local image, video, and music generation directly inside web browsers without cloud dependency.",
       "link": "https://huggingface.co/blog/diffusersjs",
       "source": "Hugging Face Blog"
     },
     {
-      "title": "Adding Segmentation and Text-Free Pointing to vLLM for Molmo 3",
-      "summary": "AllenAI and the vLLM team integrate advanced segmentation and pointing capabilities into vLLM for the Molmo 3 multimodal vision model.",
-      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "source": "Hugging Face Blog"
+      "title": "ReBound: Readout-Aware Boundary Pruning for Mamba",
+      "summary": "Researchers proposed ReBound, a training-free pruning technique that accelerates Mamba prefill by removing low-impact boundary representations while protecting final readout accuracy.",
+      "link": "https://arxiv.org/abs/2612.41482",
+      "source": "arXiv cs.AI"
     }
   ],
   "companies": [
     {
-      "title": "Opening an OpenAI Office in Canada",
-      "summary": "OpenAI is expanding its international footprint by launching a new office in Toronto to tap into local technical talent and support regional enterprise AI adoption.",
-      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "title": "OpenAI Introduces GPT-Live-1.2 with Full-Duplex Video",
+      "summary": "OpenAI launched GPT-Live-1.2, bringing real-time full-duplex video and audio streaming capabilities to ChatGPT and the developer API.",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
       "source": "OpenAI News"
     },
     {
-      "title": "Advancing Frontier Cyber Defense with Gemini Titanium",
-      "summary": "Google unveiled Gemini Titanium, a specialized cybersecurity model engineered with state-of-the-art capabilities tailored for autonomous threat defense and vulnerability analysis.",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "source": "Google AI Blog"
+      "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini",
+      "summary": "Google DeepMind integrated advanced cryptanalysis safeguards into its Carbon and Neon models to prevent misuse in breaking standard cryptographic protocols.",
+      "link": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
+      "source": "MarkTechPost"
     },
     {
-      "title": "Introducing OpenAI Voyager",
-      "summary": "OpenAI launched Voyager, a strategic program providing corporate partners and research teams priority access to next-generation capabilities to tackle intractable domain problems.",
-      "link": "https://openai.com/index/voyager",
+      "title": "OpenAI Expands Presence with New Canada Office",
+      "summary": "OpenAI announced the opening of a new office in Toronto, aiming to tap into local technical talent and expand enterprise partnerships in Canada.",
+      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
       "source": "OpenAI News"
     }
   ],
   "learning": [
     {
-      "title": "What Is a Token Factory? How It Works, Costs and Limits",
-      "summary": "A comprehensive foundational guide breaking down the economics, software infrastructure, and hardware requirements behind producing AI tokens at enterprise scale.",
-      "link": "https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/",
-      "source": "MarkTechPost"
+      "title": "Energy-Based Models Tutorial: Hopfield to JEPA",
+      "summary": "A comprehensive pedagogical tutorial breaking down energy-based models, training routes, diffusion links, and joint-embedding predictive architectures for practitioners.",
+      "link": "https://arxiv.org/abs/2612.41656",
+      "source": "arXiv cs.AI"
     },
     {
-      "title": "What Is MCP? How It Works, What It Costs and Where It Fails",
-      "summary": "An architectural deep-dive into the Model Context Protocol (MCP), explaining how to wrap data systems once as MCP servers so any compatible AI app can consume them.",
-      "link": "https://www.marktechpost.com/2026/12/28/what-is-mcp/",
-      "source": "MarkTechPost"
+      "title": "CPUTalks: Implementing Speech Pipelines on CPU",
+      "summary": "A detailed practitioner's guide on executing real-time voice activity detection, speech recognition, and small language models strictly on mobile and embedded CPUs without GPUs.",
+      "link": "https://arxiv.org/abs/2612.41603",
+      "source": "arXiv cs.AI"
     },
     {
-      "title": "70 of Our Most Helpful Tips and Prompts of 2026",
-      "summary": "Google's curated compilation of top prompt engineering guides, workflows, and developer tips across Gemini, Search, and Notebook LM from the past year.",
+      "title": "Google's 70 Most Helpful AI Tips and Prompts of 2026",
+      "summary": "An official compilation of top prompts, workflow tricks, and educational guides for leveraging Gemini, NotebookLM, and AI Search features effectively.",
       "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
       "source": "Google AI Blog"
     }
