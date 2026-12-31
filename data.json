@@ -1,108 +1,107 @@
 {
-  "lastUpdated": "2026-12-30T23:59:00Z",
+  "lastUpdated": "2026-12-31T23:59:59Z",
   "highlights": [
-    "OpenAI, Google, and Alibaba advance domain-specific AI frontiers with major releases tailored for cybersecurity, real-time voice/video interaction, and 100+ round visual editing.",
-    "Enterprise multi-agent architectures mature as AWS and researchers formalize training-free routing and relational guardrails (RelShield) for production deployments.",
-    "On-device and browser-based AI accelerates through open-source tools including Diffusers.js, Hugging Face's tokenizers v1.0.0, and Telegram's Apache 2.0 TinyASR model."
+    "Autonomous AI agents are expanding rapidly into complex scientific simulations, materials discovery, and recursive self-improvement workflows.",
+    "Major breakthroughs in on-device acceleration and efficient token/context architectures are dramatically cutting inference costs for production builders."
   ],
   "agents": [
     {
-      "title": "Google Cloud Open-Sources SpannerCG Code Graph for Coding Agents",
-      "summary": "Google Cloud open-sourced SpannerCG, enabling AI coding agents to query structured code graphs over MCP instead of reading full files, drastically cutting token overhead.",
-      "link": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
-      "source": "MarkTechPost"
-    },
-    {
-      "title": "AWS Benchmarks Production Multi-Agent Routing at Scale",
-      "summary": "Research on 1.2K+ enterprise sub-agents shows a training-free 3-stage routing system elevates Haiku 4.5 performance to Opus 4.8 levels at only 10% of the cost.",
-      "link": "https://arxiv.org/abs/2612.45484",
+      "title": "Semantic-Agent: Ontology Engineering Framework",
+      "summary": "An open-source framework featuring 64 tools and Model Context Protocol (MCP) support, enabling LLM agents to perform collaborative ontology engineering and match tasks.",
+      "link": "https://arxiv.org/abs/2612.47277",
       "source": "arXiv cs.AI"
     },
     {
-      "title": "RelShield Introduces Maximally Permissive Safety Guardrails for Tool Agents",
-      "summary": "RelShield synthesizes state-aware safety restrictions directly from first-order logic over relational databases, keeping safe actions available while enforcing precise state integrity.",
-      "link": "https://arxiv.org/abs/2612.45692",
+      "title": "Looped-RSI: Periodic Population-Level Consolidation",
+      "summary": "Augments branching self-improvement with periodic population consolidation, achieving up to 9.9x higher best scores than HyperAgent across interactive environments.",
+      "link": "https://arxiv.org/abs/2612.47265",
       "source": "arXiv cs.AI"
+    },
+    {
+      "title": "Agentic Resource Discovery 1.0 and Banyan",
+      "summary": "A new release connecting autonomous agents directly to the world's open data sources for seamless retrieval and ingestion.",
+      "link": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face Blog"
     }
   ],
   "models": [
     {
-      "title": "OpenAI Releases GPT-6.2 Cyber for Vulnerability Research",
-      "summary": "OpenAI unveiled GPT-6.2 Cyber, a frontier model optimized for automated vulnerability research, binary reverse engineering, and cyber-critical defense applications.",
-      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "source": "OpenAI News"
+      "title": "Alibaba Qwen-Audio-4 Live, ASR and TTS Voice Models",
+      "summary": "Hosted speech models offering full-duplex conversational audio at $0.039 per active minute, along with extensive ASR (153 languages) and TTS support.",
+      "link": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+      "source": "MarkTechPost"
     },
     {
-      "title": "Alibaba Launches Qwen-Image-3.5 for Multi-Round Editing",
-      "summary": "Alibaba's new Qwen-Image-3.5 model accepts 10 reference images and supports over 100 sequential edit rounds, taking top marks on the Arena image editing leaderboard.",
+      "title": "Alibaba Qwen-Image-3.5 for Multi-Round Editing",
+      "summary": "A hosted image generation and editing model accepting up to 10 reference images with strong multi-round editing capabilities.",
       "link": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
       "source": "MarkTechPost"
     },
     {
-      "title": "OpenAI Unveils GPT-Live-1.2 with Full-Duplex Video Capabilities",
-      "summary": "GPT-Live-1.2 brings low-latency full-duplex video and audio interaction to ChatGPT and API users, processing visual inputs live while holding real-time conversations.",
-      "link": "https://openai.com/index/introducing-gpt-live-1-2",
-      "source": "OpenAI News"
+      "title": "EmbeddingGemma for Biomedicine",
+      "summary": "Google's new biomedical embedding model built for private, multimodal search and classification across text, images, and single-cell data.",
+      "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "Google AI Blog"
     }
   ],
   "tools": [
     {
-      "title": "Hugging Face Releases Diffusers.js for In-Browser Media Generation",
-      "summary": "Diffusers.js enables developers to run image, video, and audio generation models locally inside client web browsers via WebGPU without relying on server-side GPUs.",
-      "link": "https://huggingface.co/blog/diffusersjs",
-      "source": "Hugging Face Blog"
+      "title": "Google Cloud SpannerCG Open-Source Code Graph",
+      "summary": "An open-source code graph that AI coding agents can query over MCP instead of scanning raw files, saving up to 50% in context tokens.",
+      "link": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
+      "source": "MarkTechPost"
     },
     {
-      "title": "Hugging Face Tokenizers Reaches v1.0.0 Milestone",
-      "summary": "Hugging Face released tokenizers v1.0.0, offering significantly faster, cross-platform, and verified tokenization across multiple programming environments.",
+      "title": "tokenizers v1.0.0 Release",
+      "summary": "Hugging Face releases tokenizers v1.0.0, bringing faster and completely correct tokenization infrastructure across multiple environments.",
       "link": "https://huggingface.co/blog/tokenizers-v1-release",
       "source": "Hugging Face Blog"
     },
     {
-      "title": "Telegram Re-Licenses 34 MB TinyASR Model to Apache 2.0",
-      "summary": "Telegram re-licensed its TinyASR library to Apache 2.0, delivering a 34MB lightweight speech recognition engine covering 75 languages for edge deployment.",
-      "link": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
-      "source": "MarkTechPost"
+      "title": "Diffusers.js: Local Browser Generation",
+      "summary": "Enables local image, video, and music generation directly inside web browsers using Hugging Face's new JavaScript library.",
+      "link": "https://huggingface.co/blog/diffusersjs",
+      "source": "Hugging Face Blog"
     }
   ],
   "companies": [
     {
-      "title": "OpenAI Launches ChatGPT for Financial Services",
-      "summary": "OpenAI introduced a specialized financial tier powered by GPT-6.3 Astra, featuring automated deal screening, specialized reasoning, and live market data feeds.",
-      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "title": "OpenAI Introduces GPT-Live-1.2 with Full-Duplex Video",
+      "summary": "Brings real-time, full-duplex video capabilities to ChatGPT and the OpenAI API, allowing models to see shared visuals while listening and responding instantly.",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
       "source": "OpenAI News"
     },
     {
-      "title": "OpenAI Introduces Voyager Program for Enterprise Breakthroughs",
-      "summary": "OpenAI launched Voyager, providing enterprise partners and scientific research teams early access to next-generation AI capabilities for complex domain problems.",
-      "link": "https://openai.com/index/voyager",
-      "source": "OpenAI News"
+      "title": "Google DeepMind Rolls Out Gemini Cryptanalysis Safeguards",
+      "summary": "Adds built-in safeguards to Carbon and Neon models to prevent assisting users in breaking widely deployed cryptography.",
+      "link": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
+      "source": "MarkTechPost"
     },
     {
-      "title": "Google Previews Google Flow Creative Video Agent",
-      "summary": "Google introduced Google Flow in experimental preview for AI Ultra subscribers, facilitating single-workspace multi-shot video creation from creative briefs.",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "source": "Google AI Blog"
+      "title": "Telegram Open-Sources TinyASR under Apache 2.0",
+      "summary": "Relicenses the 34 MB on-device speech recognition library covering 75 languages from GPL-3.0 to Apache 2.0 for flexible commercial integration.",
+      "link": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
+      "source": "MarkTechPost"
     }
   ],
   "learning": [
     {
-      "title": "Guide: Understanding AI Agent Harness Architecture and Failure Modes",
-      "summary": "A practical technical guide explaining the software loop behind agent execution, covering control loops, tool provision, stopping conditions, and cost bottlenecks.",
+      "title": "AI in 2027: What to Expect, and How We Got Here From 2020",
+      "summary": "A comprehensive retrospective and forward-looking guide detailing the trajectory of LLMs, agent cost curves, and industry shifts from 2020 to 2027.",
+      "link": "https://www.marktechpost.com/2026/12/31/ai-in-2027/",
+      "source": "MarkTechPost"
+    },
+    {
+      "title": "What Is an Agent Harness? How It Works, Costs and Fails",
+      "summary": "An educational deep-dive into agent harnesses—explaining execution loops, permission boundaries, cost optimization, and common failure modes.",
       "link": "https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/",
       "source": "MarkTechPost"
     },
     {
-      "title": "Guide: Model Context Protocol (MCP) Standards and Server Integration",
-      "summary": "An in-depth guide covering Model Context Protocol architecture, showing developers how to wrap custom application state into standardized MCP servers for AI apps.",
-      "link": "https://www.marktechpost.com/2026/12/28/what-is-mcp/",
+      "title": "What Is a Token Factory? How It Works, Costs and Limits",
+      "summary": "A foundational guide analyzing computing infrastructure, data centers, and hosted APIs that convert power and prompts into high-volume AI tokens.",
+      "link": "https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/",
       "source": "MarkTechPost"
-    },
-    {
-      "title": "Google Releases 70 Helpful Tips and Prompts of 2026",
-      "summary": "Google published a curated compilation of 70 actionable prompt techniques and practical workflows for Gemini, Gemini Notebook, and AI Mode in Search.",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "source": "Google AI Blog"
     }
   ]
 }
